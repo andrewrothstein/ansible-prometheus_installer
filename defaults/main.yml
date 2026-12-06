@@ -1,5 +1,5 @@
 ---
-# defaults file for prometheus-installer
+# defaults file for prometheus_installer
 prometheus_installer_parent_dir: /usr/local
 
 prometheus_installer_mirror: https://github.com
@@ -10,32 +10,32 @@ prometheus_installer_arch_map:
 
 prometheus_installer_versions:
   - name: prometheus
-    version: 2.49.1
+    version: 3.16.0
   - name: alertmanager
-    version: 0.26.0
+    version: 0.35.1
   - name: blackbox_exporter
-    version: 0.24.0
+    version: 0.30.0
   - name: consul_exporter
-    version: 0.11.0
+    version: 0.13.0
   - name: graphite_exporter
-    version: 0.15.0
+    version: 0.17.0
   - name: haproxy_exporter
-    version: 0.14.0
+    version: 0.15.0
   - name: memcached_exporter
-    version: 0.14.2
+    version: 0.18.0
   - name: mysqld_exporter
-    version: 0.15.1
+    version: 0.21.0
   - name: node_exporter
-    version: 1.7.0
+    version: 1.13.1
   - name: promlens
-    version: 0.3.0
+    version: 0.4.0
   - name: pushgateway
-    version: 1.7.0
+    version: 1.11.4
   - name: statsd_exporter
-    version: 0.26.0
+    version: 0.31.0
   - name: bind_exporter
     ghuser: prometheus-community
-    version: 0.7.0
+    version: 0.8.0
 
 prometheus_installer_checksums:
   prometheus:
@@ -400,6 +400,282 @@ prometheus_installer_checksums:
       linux-amd64: sha256:93460f66d17ee70df899e91db350d9705c20b1576800f96acbd78fa004e7dc07
       # https://github.com/prometheus/prometheus/releases/download/v2.49.1/prometheus-2.49.1.windows-amd64.tar.gz
       windows-amd64: sha256:1de49f180e6d73f55aebde7734b837010d9eee39da6bff5090a29cce7e0228be
+    # https://github.com/prometheus/prometheus/releases/download/v2.50.1/sha256sums.txt
+    '2.50.1':
+      # https://github.com/prometheus/prometheus/releases/download/v2.50.1/prometheus-2.50.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:6450b851eeeceb639c7e0b185bcbb99c6d49ea2e3f41c8adc22a57c481918aee
+      # https://github.com/prometheus/prometheus/releases/download/v2.50.1/prometheus-2.50.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:93fc6101a56b4f45e166f4789789a2a77f680cafd34215c063d1db1e6f21da54
+      # https://github.com/prometheus/prometheus/releases/download/v2.50.1/prometheus-2.50.1.linux-amd64.tar.gz
+      linux-amd64: sha256:936f3777f8c3a4a90d3c58a6f410350d5932c79367b99771d002bd36e48bd05b
+      # https://github.com/prometheus/prometheus/releases/download/v2.50.1/prometheus-2.50.1.linux-arm64.tar.gz
+      linux-arm64: sha256:9f1a65cf08cef3dcd5f0d38d8673ecfaf1054aa9e1e5c18c94efd8546c1fdd96
+      # https://github.com/prometheus/prometheus/releases/download/v2.50.1/prometheus-2.50.1.windows-amd64.tar.gz
+      windows-amd64: sha256:9ec0be5e29cb055c58ec7bae0b3970a1c3bce423042659a1c3fbfed05043891f
+    # https://github.com/prometheus/prometheus/releases/download/v2.51.2/sha256sums.txt
+    '2.51.2':
+      # https://github.com/prometheus/prometheus/releases/download/v2.51.2/prometheus-2.51.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:cdfced359c41718c0656b35038e03ebf416ea76c80325976bb3948ae5a0aaf45
+      # https://github.com/prometheus/prometheus/releases/download/v2.51.2/prometheus-2.51.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:7bdf4d09562ad21e54b1beab43f3df309ca2b3bf82476ef377830ae81e1f966e
+      # https://github.com/prometheus/prometheus/releases/download/v2.51.2/prometheus-2.51.2.linux-amd64.tar.gz
+      linux-amd64: sha256:9bec7432fb92d80fdc193a0154f6c53653c37f8302528b06d63cf4a10a8b897f
+      # https://github.com/prometheus/prometheus/releases/download/v2.51.2/prometheus-2.51.2.linux-arm64.tar.gz
+      linux-arm64: sha256:f246bd6502c95de2cd483e22806bffcd7f2f273b722c9c2a7642f86fa4c8064b
+      # https://github.com/prometheus/prometheus/releases/download/v2.51.2/prometheus-2.51.2.windows-amd64.tar.gz
+      windows-amd64: sha256:6702cffc0f8ebbca606e02a9b91ee7840bb7c3ab3eb9034b8bcc8b8fb4f69846
+    # https://github.com/prometheus/prometheus/releases/download/v2.52.0/sha256sums.txt
+    '2.52.0':
+      # https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:6c5c05dd67074ade127004ddece0dac331309b16964e315211caf1a25c1f1826
+      # https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a4bbadbede57f9568404d43afec160243a977999007a1acb9a579e418ce048b9
+      # https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.linux-amd64.tar.gz
+      linux-amd64: sha256:7f31c5d6474bbff3e514e627e0b7a7fbbd4e5cea3f315fd0b76cad50be4c1ba3
+      # https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.linux-arm64.tar.gz
+      linux-arm64: sha256:b503c0f552e381d7d3f84dfd275166bf07c74f99c428ffed69447d4ab3259901
+      # https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4e6a93557a08653cdc15abc6163ad6fb258515379fc9039112325688a8c2885e
+    # https://github.com/prometheus/prometheus/releases/download/v2.53.5/sha256sums.txt
+    '2.53.5':
+      # https://github.com/prometheus/prometheus/releases/download/v2.53.5/prometheus-2.53.5.darwin-amd64.tar.gz
+      darwin-amd64: sha256:24a769f08c0a18ab1b7ef588ccf78b801ea27af21b2aeef1f873f8e638edc043
+      # https://github.com/prometheus/prometheus/releases/download/v2.53.5/prometheus-2.53.5.darwin-arm64.tar.gz
+      darwin-arm64: sha256:971553b2aadc7323fbf7fd5ec49159cee6fe67c16d6088113dce45a2c2108489
+      # https://github.com/prometheus/prometheus/releases/download/v2.53.5/prometheus-2.53.5.linux-amd64.tar.gz
+      linux-amd64: sha256:456eb31530484d181e860e329fa0c6628e79eb388fac670cdeb4fa5d57c74ed9
+      # https://github.com/prometheus/prometheus/releases/download/v2.53.5/prometheus-2.53.5.linux-arm64.tar.gz
+      linux-arm64: sha256:c47274a855b6df116f5f8b6e8583a8f4f482e22e9cff9faf2518f444639a28e0
+      # https://github.com/prometheus/prometheus/releases/download/v2.53.5/prometheus-2.53.5.windows-amd64.tar.gz
+      windows-amd64: sha256:6e637caa71988d924e371b62e41635081f99df3d2a202d81d5b8b049a33f0e1c
+    # https://github.com/prometheus/prometheus/releases/download/v2.54.1/sha256sums.txt
+    '2.54.1':
+      # https://github.com/prometheus/prometheus/releases/download/v2.54.1/prometheus-2.54.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:841e823ddee1da5fcbce5266bd448c2511297c570a6310a7bf81b226f0def5ea
+      # https://github.com/prometheus/prometheus/releases/download/v2.54.1/prometheus-2.54.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ac80faf6bb4e135f58e7d3f2423f561286d07205a93fef2e4bf2c56ce1484038
+      # https://github.com/prometheus/prometheus/releases/download/v2.54.1/prometheus-2.54.1.linux-amd64.tar.gz
+      linux-amd64: sha256:31715ef65e8a898d0f97c8c08c03b6b9afe485ac84e1698bcfec90fc6e62924f
+      # https://github.com/prometheus/prometheus/releases/download/v2.54.1/prometheus-2.54.1.linux-arm64.tar.gz
+      linux-arm64: sha256:3d9946ca730f2679bbd63e9d40e559a0ba227a638d237e723af1a99bd7098263
+      # https://github.com/prometheus/prometheus/releases/download/v2.54.1/prometheus-2.54.1.windows-amd64.tar.gz
+      windows-amd64: sha256:e0673efb12244abd1a7a0f7e9c48e262c4b2e93410425f74047e7b32b72f40fc
+    # https://github.com/prometheus/prometheus/releases/download/v2.55.1/sha256sums.txt
+    '2.55.1':
+      # https://github.com/prometheus/prometheus/releases/download/v2.55.1/prometheus-2.55.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:ba915f45b680566646fc824f2b9793dbcd2741c157a5a599be2cb4665b38b498
+      # https://github.com/prometheus/prometheus/releases/download/v2.55.1/prometheus-2.55.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:551d557d8b4e5e5ed4fdbfea9622034f6e9ee760986d876736ced885b764bae9
+      # https://github.com/prometheus/prometheus/releases/download/v2.55.1/prometheus-2.55.1.linux-amd64.tar.gz
+      linux-amd64: sha256:19700bdd42ec31ee162e4079ebda4cd0a44432df4daa637141bdbea4b1cd8927
+      # https://github.com/prometheus/prometheus/releases/download/v2.55.1/prometheus-2.55.1.linux-arm64.tar.gz
+      linux-arm64: sha256:af43368bc6379c3c8bd5ac0b82208060bba22267bf01ad3ab5df56ad5725bf88
+      # https://github.com/prometheus/prometheus/releases/download/v2.55.1/prometheus-2.55.1.windows-amd64.tar.gz
+      windows-amd64: sha256:37910cbe6465b7ce10f419598b40337e20241c4e0496093c1320ad6216bc1535
+    # https://github.com/prometheus/prometheus/releases/download/v3.0.1/sha256sums.txt
+    '3.0.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.0.1/prometheus-3.0.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:d45a9dab9ee9f40a27f2b7dde227843753d6f648ccf2d2c8477b9c7ffd75c0a0
+      # https://github.com/prometheus/prometheus/releases/download/v3.0.1/prometheus-3.0.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:803d1ae747d39a4637ad33df254854f2a76663a6dd4ade0066b7f25617feba3d
+      # https://github.com/prometheus/prometheus/releases/download/v3.0.1/prometheus-3.0.1.linux-amd64.tar.gz
+      linux-amd64: sha256:43f6f228ef59e0c2f6994e489c5c76c6671553eaa99ded0aea1cd31366222916
+      # https://github.com/prometheus/prometheus/releases/download/v3.0.1/prometheus-3.0.1.linux-arm64.tar.gz
+      linux-arm64: sha256:58e8d4f3ab633528fa784740409c529f4a434f8a0e3cf4d2f56e75ce2db69aa8
+      # https://github.com/prometheus/prometheus/releases/download/v3.0.1/prometheus-3.0.1.windows-amd64.tar.gz
+      windows-amd64: sha256:5f7441790c0f2702a89c0840b860e402c4a0a697f2f06df3a62a03ec044530b6
+    # https://github.com/prometheus/prometheus/releases/download/v3.1.0/sha256sums.txt
+    '3.1.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.1.0/prometheus-3.1.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:de958826f9ca20003b30c48fa3f2fcfa67b2a3aebcabd6230e90bb94f92d86e8
+      # https://github.com/prometheus/prometheus/releases/download/v3.1.0/prometheus-3.1.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:8ebe1d60d8864ae3e10a359c3b543563e972505e5ef6fe1d00586d86a7e813fc
+      # https://github.com/prometheus/prometheus/releases/download/v3.1.0/prometheus-3.1.0.linux-amd64.tar.gz
+      linux-amd64: sha256:9a9d1e115d1745826b13aec3f1409780b9fcf1d4206746cb4faee46ca5add70c
+      # https://github.com/prometheus/prometheus/releases/download/v3.1.0/prometheus-3.1.0.linux-arm64.tar.gz
+      linux-arm64: sha256:c12b9e368006873df0c8865771af0434a3edfc8c8eaeea62b73d3974bff7f2a1
+      # https://github.com/prometheus/prometheus/releases/download/v3.1.0/prometheus-3.1.0.windows-amd64.tar.gz
+      windows-amd64: sha256:a655b2e589a906d977a83c7290ed5d5323e7f25ead12716a1545aef23d60d70c
+    # https://github.com/prometheus/prometheus/releases/download/v3.2.1/sha256sums.txt
+    '3.2.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.2.1/prometheus-3.2.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:e73ecf2ccd3ecca4bba8f2f82f82c8c51d190283217c6007b41bfe2478ebe482
+      # https://github.com/prometheus/prometheus/releases/download/v3.2.1/prometheus-3.2.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f71d933be340486e27625a9b80c7be8282a5c8dbb041594ba2e52a4788dc6ebb
+      # https://github.com/prometheus/prometheus/releases/download/v3.2.1/prometheus-3.2.1.linux-amd64.tar.gz
+      linux-amd64: sha256:a622e3007c9109a7f470e1433cbd29bf392596715cf7eea8b81b37fa9d26b7be
+      # https://github.com/prometheus/prometheus/releases/download/v3.2.1/prometheus-3.2.1.linux-arm64.tar.gz
+      linux-arm64: sha256:f2dec3178f1181c1b795b275750d056e71ead13f7fbfe08b76834c4ec20b748e
+      # https://github.com/prometheus/prometheus/releases/download/v3.2.1/prometheus-3.2.1.windows-amd64.tar.gz
+      windows-amd64: sha256:9fa1262ab9369b011794f8781ee05ea3ec1983c2e41a85224de7d9fe5c0dbc89
+    # https://github.com/prometheus/prometheus/releases/download/v3.3.1/sha256sums.txt
+    '3.3.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.3.1/prometheus-3.3.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:9b248541716ab0d3ca20ca3fa980f5109883d0e07dc9b0a1731997adda203be1
+      # https://github.com/prometheus/prometheus/releases/download/v3.3.1/prometheus-3.3.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:53da5fec3c0fc5f55a594aea928a42d2a8e112c3639a94ada4d2a44061f0f883
+      # https://github.com/prometheus/prometheus/releases/download/v3.3.1/prometheus-3.3.1.linux-amd64.tar.gz
+      linux-amd64: sha256:e22600b314f65fd180fe17c0afeea85ed8484e924fc589c2331b084813699ef0
+      # https://github.com/prometheus/prometheus/releases/download/v3.3.1/prometheus-3.3.1.linux-arm64.tar.gz
+      linux-arm64: sha256:6e3b24c13c55bb2f0e05248327276e6ad6e96ceea4865296a41cbbc092dd45ea
+      # https://github.com/prometheus/prometheus/releases/download/v3.3.1/prometheus-3.3.1.windows-amd64.tar.gz
+      windows-amd64: sha256:c170de5ebfcf136330dba60bbf26b96e004f5f789e2c266458b14b7f8774640a
+    # https://github.com/prometheus/prometheus/releases/download/v3.4.2/sha256sums.txt
+    '3.4.2':
+      # https://github.com/prometheus/prometheus/releases/download/v3.4.2/prometheus-3.4.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:0c046a68e51c0e7245b7cc37a83c3db69cc0af8224de9947b24c48512f120462
+      # https://github.com/prometheus/prometheus/releases/download/v3.4.2/prometheus-3.4.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:194e57f02dd2d1e3691eafc6f14b11cdc2c569d64f9cdefd0bf18b561843e097
+      # https://github.com/prometheus/prometheus/releases/download/v3.4.2/prometheus-3.4.2.linux-amd64.tar.gz
+      linux-amd64: sha256:630177c6ad011193987904f09ffafec29d531abfeb5e43fa3714e376e5f28ddc
+      # https://github.com/prometheus/prometheus/releases/download/v3.4.2/prometheus-3.4.2.linux-arm64.tar.gz
+      linux-arm64: sha256:6c4ba48d2efe582bd70c296a2184fbb1adf03c1cb3ef8e8b61bb009ed3d73c85
+      # https://github.com/prometheus/prometheus/releases/download/v3.4.2/prometheus-3.4.2.windows-amd64.tar.gz
+      windows-amd64: sha256:cb13dcc3b05211a3e778772f2e10b87711a7930aa631d4843ad81e0ff7c75935
+    # https://github.com/prometheus/prometheus/releases/download/v3.5.5/sha256sums.txt
+    '3.5.5':
+      # https://github.com/prometheus/prometheus/releases/download/v3.5.5/prometheus-3.5.5.darwin-amd64.tar.gz
+      darwin-amd64: sha256:f6c86defa025de8e5fd79bcf45a098b193aaca60164564d4cae897032c9943be
+      # https://github.com/prometheus/prometheus/releases/download/v3.5.5/prometheus-3.5.5.darwin-arm64.tar.gz
+      darwin-arm64: sha256:20543aaa193abfa8ecaa71a980f264f541bfffd138892edc9edc039afb17b812
+      # https://github.com/prometheus/prometheus/releases/download/v3.5.5/prometheus-3.5.5.linux-amd64.tar.gz
+      linux-amd64: sha256:64d0beab873272b861a91df41668bc852c7e2e5b23f75c16059fb15b5630c577
+      # https://github.com/prometheus/prometheus/releases/download/v3.5.5/prometheus-3.5.5.linux-arm64.tar.gz
+      linux-arm64: sha256:b4676dba3271deea2a92a3e85ac31cde67be707fdff54c5dbf48c9f2ecac5085
+      # https://github.com/prometheus/prometheus/releases/download/v3.5.5/prometheus-3.5.5.windows-amd64.tar.gz
+      windows-amd64: sha256:40abb0c0b3905f659300850971116e53762c3fde95aa95cc68c6f48e8d399502
+    # https://github.com/prometheus/prometheus/releases/download/v3.6.0/sha256sums.txt
+    '3.6.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:2af38205256cc815af43316af4d7d2d0d3fc1f03913a67cee757bec53e24b893
+      # https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ad132f6b1651a2bdaa8464fb122898747ac406defc03e33a118afddd23138b65
+      # https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.linux-amd64.tar.gz
+      linux-amd64: sha256:2002ef4a55a64161affccd2786c7081d4e3b3a8d08786a98b3bb110971414916
+      # https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.linux-arm64.tar.gz
+      linux-arm64: sha256:f7e66b9d47e86988fe8e7cb5a5b326cab6c56f5a74ba7133b899ef1daedaf633
+      # https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4c4081ebf3a44307b4e960ff9ffe25d5f70ac19dac49f14b13eb4aeb7189ba86
+    # https://github.com/prometheus/prometheus/releases/download/v3.7.3/sha256sums.txt
+    '3.7.3':
+      # https://github.com/prometheus/prometheus/releases/download/v3.7.3/prometheus-3.7.3.darwin-amd64.tar.gz
+      darwin-amd64: sha256:138c80b4c2cf8f8673d86529dc20564f7362b91f2377f34fd716e6ce151da3ad
+      # https://github.com/prometheus/prometheus/releases/download/v3.7.3/prometheus-3.7.3.darwin-arm64.tar.gz
+      darwin-arm64: sha256:322025a09dce52c8599a0e1c9fe712221de87b1d9673664f7ba4e56ef200fe15
+      # https://github.com/prometheus/prometheus/releases/download/v3.7.3/prometheus-3.7.3.linux-amd64.tar.gz
+      linux-amd64: sha256:fc9e5da126817438cf2820d9a7206c75e3122802ba8d20add3a6219a59ca6913
+      # https://github.com/prometheus/prometheus/releases/download/v3.7.3/prometheus-3.7.3.linux-arm64.tar.gz
+      linux-arm64: sha256:6af448fa4f3640eb9bd51ce71575689a1ef79843b1cf08ef1fcc7ff9a1928bfd
+      # https://github.com/prometheus/prometheus/releases/download/v3.7.3/prometheus-3.7.3.windows-amd64.tar.gz
+      windows-amd64: sha256:07bc81a669f5f3b82ef414819a52d196a12eedb31c30ab26926982eb6bb1e3c6
+    # https://github.com/prometheus/prometheus/releases/download/v3.8.1/sha256sums.txt
+    '3.8.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.8.1/prometheus-3.8.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:5e6b14ccc7f7da88a78fe97abccb637e04fa23112d5b8f79b617a5172bff4e63
+      # https://github.com/prometheus/prometheus/releases/download/v3.8.1/prometheus-3.8.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:bbd85d612045e5035d90b92ebfe2cf33f0aea6a9be3a6fd7fd41109a35d91e06
+      # https://github.com/prometheus/prometheus/releases/download/v3.8.1/prometheus-3.8.1.linux-amd64.tar.gz
+      linux-amd64: sha256:a09972ced892cd298e353eb9559f1a90f499da3fb4ff0845be352fc138780ee7
+      # https://github.com/prometheus/prometheus/releases/download/v3.8.1/prometheus-3.8.1.linux-arm64.tar.gz
+      linux-arm64: sha256:8d95804e692bba65a48d32ecdfb3d4acd8e1560d440c8cc08f48167cb838ec4b
+      # https://github.com/prometheus/prometheus/releases/download/v3.8.1/prometheus-3.8.1.windows-amd64.tar.gz
+      windows-amd64: sha256:4ec9307c4561d4565eeb695ed0bda2f50d993351ca05aaba96cc1ad3be93d159
+    # https://github.com/prometheus/prometheus/releases/download/v3.9.1/sha256sums.txt
+    '3.9.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.9.1/prometheus-3.9.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:e551f30206e503edfdca8748215a18be4921542f7f138f6f4665ec382ece3191
+      # https://github.com/prometheus/prometheus/releases/download/v3.9.1/prometheus-3.9.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:0908d168789a840a7e456fc56fdb1fbc6b572e46d1a8de9abe3e62197b9e5d1b
+      # https://github.com/prometheus/prometheus/releases/download/v3.9.1/prometheus-3.9.1.linux-amd64.tar.gz
+      linux-amd64: sha256:86a6999dd6aacbd994acde93c77cfa314d4be1c8e7b7c58f444355c77b32c584
+      # https://github.com/prometheus/prometheus/releases/download/v3.9.1/prometheus-3.9.1.linux-arm64.tar.gz
+      linux-arm64: sha256:4e7f291e527d8aca912a995c183128388c9e048065aff84f74f5a55c9bef3793
+      # https://github.com/prometheus/prometheus/releases/download/v3.9.1/prometheus-3.9.1.windows-amd64.tar.gz
+      windows-amd64: sha256:4b95babeb27bfc27807779c47f33776179df09154cfb442568df7abd506202d2
+    # https://github.com/prometheus/prometheus/releases/download/v3.10.0/sha256sums.txt
+    '3.10.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.10.0/prometheus-3.10.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:018d4fc823a4592235b94eae66167d4c4995dc1a6c772f359767437ae49676ba
+      # https://github.com/prometheus/prometheus/releases/download/v3.10.0/prometheus-3.10.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:d113f1f3dca336bc9464653a29d1eddb1d81f75ce6360bff6e0cf3d14510c6d9
+      # https://github.com/prometheus/prometheus/releases/download/v3.10.0/prometheus-3.10.0.linux-amd64.tar.gz
+      linux-amd64: sha256:41c50d97bb6a181623fc89d3fe61d0cc68ee69cc93da9091b8bba005f9690122
+      # https://github.com/prometheus/prometheus/releases/download/v3.10.0/prometheus-3.10.0.linux-arm64.tar.gz
+      linux-arm64: sha256:f6fc81c7955b6e1ddd532c62b55896f7e7a61d997a3817ac3534114f2dd33ab1
+      # https://github.com/prometheus/prometheus/releases/download/v3.10.0/prometheus-3.10.0.windows-amd64.tar.gz
+      windows-amd64: sha256:eda3770eb5dd4bb15063649b6783d733fa42fdc6ff6101114fa65f7c1c3f48db
+    # https://github.com/prometheus/prometheus/releases/download/v3.11.3/sha256sums.txt
+    '3.11.3':
+      # https://github.com/prometheus/prometheus/releases/download/v3.11.3/prometheus-3.11.3.darwin-amd64.tar.gz
+      darwin-amd64: sha256:ebd86b50e816e3752edff25202593fc31e08771f14c5f6d4a24737f0304385be
+      # https://github.com/prometheus/prometheus/releases/download/v3.11.3/prometheus-3.11.3.darwin-arm64.tar.gz
+      darwin-arm64: sha256:742773c5b3958eec5e6b58802f25cf77b47a319219ce0d508ed2f657c61d8859
+      # https://github.com/prometheus/prometheus/releases/download/v3.11.3/prometheus-3.11.3.linux-amd64.tar.gz
+      linux-amd64: sha256:9479af67673316278958cda1f39b88a09f8921084e039c65acca060d0447bb38
+      # https://github.com/prometheus/prometheus/releases/download/v3.11.3/prometheus-3.11.3.linux-arm64.tar.gz
+      linux-arm64: sha256:d2ec0a96259afde955ad1560ced303cef99cac4dac676bd4dd7614d76adb708a
+      # https://github.com/prometheus/prometheus/releases/download/v3.11.3/prometheus-3.11.3.windows-amd64.tar.gz
+      windows-amd64: sha256:edd29bea2d0fab32d5ad3fdd64f8d09640bef8854b888cac22b61c009757b0c7
+    # https://github.com/prometheus/prometheus/releases/download/v3.12.0/sha256sums.txt
+    '3.12.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.12.0/prometheus-3.12.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:2ba677d85e3fa5c67b2033595b3830c699ba779343b019d8253cd0479ef67816
+      # https://github.com/prometheus/prometheus/releases/download/v3.12.0/prometheus-3.12.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:d758070049a4de5abbeb925b1d4540c5c38a2f40d1356f59aa17a71ac8b48be3
+      # https://github.com/prometheus/prometheus/releases/download/v3.12.0/prometheus-3.12.0.linux-amd64.tar.gz
+      linux-amd64: sha256:20da47f8e5303f74aecb78edd7f7e39041dac08ac4939dba75efd7a900ae8867
+      # https://github.com/prometheus/prometheus/releases/download/v3.12.0/prometheus-3.12.0.linux-arm64.tar.gz
+      linux-arm64: sha256:281492bf04ed171cb09d24377e9777f56e55ccb6445ef197b66bd1693bd9b7f1
+      # https://github.com/prometheus/prometheus/releases/download/v3.12.0/prometheus-3.12.0.windows-amd64.tar.gz
+      windows-amd64: sha256:9d712b9b055c7b6352c9fbbae44a9d8e725a7e1012f13cad2c077ba4fbf393fa
+    # https://github.com/prometheus/prometheus/releases/download/v3.13.6/sha256sums.txt
+    '3.13.6':
+      # https://github.com/prometheus/prometheus/releases/download/v3.13.6/prometheus-3.13.6.darwin-amd64.tar.gz
+      darwin-amd64: sha256:73dacd0a22ae0d7a5cd8fd7d8773c2657db7b2406b067bb73a135c3d995c1c2e
+      # https://github.com/prometheus/prometheus/releases/download/v3.13.6/prometheus-3.13.6.darwin-arm64.tar.gz
+      darwin-arm64: sha256:0df1331c020df6512044af520cee41b56324ef42bd0d831b636ac2b1e0ab7b3d
+      # https://github.com/prometheus/prometheus/releases/download/v3.13.6/prometheus-3.13.6.linux-amd64.tar.gz
+      linux-amd64: sha256:19b5624e7a7af7459131b8187264e2bc9a00babc5400b556c73134307985e7af
+      # https://github.com/prometheus/prometheus/releases/download/v3.13.6/prometheus-3.13.6.linux-arm64.tar.gz
+      linux-arm64: sha256:a7e2f34954168058fc467c2312a5cf4a740152a0728ad845b2eaaa53decb3c7a
+      # https://github.com/prometheus/prometheus/releases/download/v3.13.6/prometheus-3.13.6.windows-amd64.tar.gz
+      windows-amd64: sha256:9e25e42ce8024fdc94b2044d6e0c8bdbcaba501bb4f954f8108acfc3605218ae
+    # https://github.com/prometheus/prometheus/releases/download/v3.14.0/sha256sums.txt
+    '3.14.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.14.0/prometheus-3.14.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:a14307b9726e66cadb81be9a544732623af26dabeb7702c987aa9c3c062ada34
+      # https://github.com/prometheus/prometheus/releases/download/v3.14.0/prometheus-3.14.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a9623f7f4fe65b1b171b423c1a72bbf23dfdf41a171dcb33e7dd302af80dc01c
+      # https://github.com/prometheus/prometheus/releases/download/v3.14.0/prometheus-3.14.0.linux-amd64.tar.gz
+      linux-amd64: sha256:f665c6da19eb7ba399c915d30c7d9793c9b417bf8a749b504bc470678631478d
+      # https://github.com/prometheus/prometheus/releases/download/v3.14.0/prometheus-3.14.0.linux-arm64.tar.gz
+      linux-arm64: sha256:077f3781ab7245dc04c9a3c9b78ba120fc8e41aa0dc97489b0af67247e50ba83
+      # https://github.com/prometheus/prometheus/releases/download/v3.14.0/prometheus-3.14.0.windows-amd64.tar.gz
+      windows-amd64: sha256:272bcdd15d9327c7b1e08fe916ea48633819f82f2ea0bf354e6b8c0350c156ba
+    # https://github.com/prometheus/prometheus/releases/download/v3.15.1/sha256sums.txt
+    '3.15.1':
+      # https://github.com/prometheus/prometheus/releases/download/v3.15.1/prometheus-3.15.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:c89fcb30045d8c394c9d93e96cbbee3aaf2448a48326b417e811eb4e528edf88
+      # https://github.com/prometheus/prometheus/releases/download/v3.15.1/prometheus-3.15.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:0d4d3d9837d27e4fcd0bd16d115b1b8d6732a4bf3e69107f1190d9ef653ae471
+      # https://github.com/prometheus/prometheus/releases/download/v3.15.1/prometheus-3.15.1.linux-amd64.tar.gz
+      linux-amd64: sha256:6a726885328ad9efebbf36e876ce2fb6225468a71fd1e7ce3ba666d5f4d97a84
+      # https://github.com/prometheus/prometheus/releases/download/v3.15.1/prometheus-3.15.1.linux-arm64.tar.gz
+      linux-arm64: sha256:ceb6d21493c37ca0b4513b147642797c68cf39a0f50a444d50e1e80c74f21b26
+      # https://github.com/prometheus/prometheus/releases/download/v3.15.1/prometheus-3.15.1.windows-amd64.tar.gz
+      windows-amd64: sha256:24349b9121f9a13a0187784aa861060c2c55f5b384954a5961d7ae3620b5d43c
+    # https://github.com/prometheus/prometheus/releases/download/v3.16.0/sha256sums.txt
+    '3.16.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:998fb3301c1d77452bdfc481f61353e2e4a3b16c97a6b725c2b7beee5464c8c2
+      # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f7c71b553316f822bdd860a3ea527ebefb2f8e944e5b7dfd419ae2653cf3ba01
+      # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz
+      linux-amd64: sha256:68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+      # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-arm64.tar.gz
+      linux-arm64: sha256:fd8571b8162f4020232d886f17340bcf92e1722985ae3b4c1d096157826c0fbe
+      # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.tar.gz
+      windows-amd64: sha256:9e46350ae75dfa766e64d4abbc00f45a327bb4198915b3fe4d74baa809a83223
   alertmanager:
     '0.17.0':
       darwin-amd64: sha256:efeebaa8e51c521ecb3440345fb65962533cae022d71dff8b127911e893ded2a
@@ -475,6 +751,222 @@ prometheus_installer_checksums:
       linux-amd64: sha256:abd73e2ee6bf67d3888699660abbecba7b076bf1f9459a3a8999d493b149ffa6
       # https://github.com/prometheus/alertmanager/releases/download/v0.26.0/alertmanager-0.26.0.windows-amd64.tar.gz
       windows-amd64: sha256:dc26fc8f9ef8b3801069803f50ae182c8b84620de3a94e0adc90c0669bc5af76
+    # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/sha256sums.txt
+    '0.27.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/alertmanager-0.27.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:7ca6de06b30e930833fd88f608973d996b0c4a08e9fd9f4f6f91ceab8f6c5f23
+      # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/alertmanager-0.27.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:2165b4b4bf279ee632bd12ce31722b940380b4b89e73995f2d4e7066747dcb1d
+      # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/alertmanager-0.27.0.linux-amd64.tar.gz
+      linux-amd64: sha256:23c3f5a3c73de91dbaec419f3c492bef636deb02680808e5d842e6553aa16074
+      # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/alertmanager-0.27.0.linux-arm64.tar.gz
+      linux-arm64: sha256:a754304b682cec61f4bd5cfc029b451a30134554b3a2f21a9c487e12814ff8f3
+      # https://github.com/prometheus/alertmanager/releases/download/v0.27.0/alertmanager-0.27.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4bba5ecd4d3ecfc7b792333333b1b9384bd375945127cccf9463972b6b688ede
+    # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/sha256sums.txt
+    '0.28.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/alertmanager-0.28.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:59398dbf950323a868476322d0d322209e10fbd256a7359fadd546c7f3441c1b
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/alertmanager-0.28.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:72e647f8f1b87a355150c9111b5c2360efe027db70c3276f51e2fbd390d4e633
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/alertmanager-0.28.0.linux-amd64.tar.gz
+      linux-amd64: sha256:6b5a38d32cddef23aad4435a58c1ea39dc0a07b4b155029c601d200720da9ca4
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/alertmanager-0.28.0.linux-arm64.tar.gz
+      linux-arm64: sha256:70d7c85a364d5d5d20e36dfff6886fbc5e105822642d5603cc2f38340dd2f7ee
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.0/alertmanager-0.28.0.windows-amd64.tar.gz
+      windows-amd64: sha256:e85e01a4d6e5a522b77cb6017300e85d4886659b8b87544ea44207e936492fa1
+    # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/sha256sums.txt
+    '0.28.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/alertmanager-0.28.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:92c8a0e97d2a5e16952a58192e8316b7af6a03e20906346478724f2f9cf09741
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/alertmanager-0.28.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:6ad077f9de99fe96843a68313f19dd2dbc1e8929135293e48bb10824bd6b4df4
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/alertmanager-0.28.1.linux-amd64.tar.gz
+      linux-amd64: sha256:5ac7ab5e4b8ee5ce4d8fb0988f9cb275efcc3f181b4b408179fafee121693311
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/alertmanager-0.28.1.linux-arm64.tar.gz
+      linux-arm64: sha256:d8832540e5b9f613d2fd759e31d603173b9c61cc7bb5e3bc7ae2f12038b1ce4f
+      # https://github.com/prometheus/alertmanager/releases/download/v0.28.1/alertmanager-0.28.1.windows-amd64.tar.gz
+      windows-amd64: sha256:fe97a59af88b9c8eb93b857ffe13f9e6bf8f9b240ee83e01df28bcc0c0a96800
+    # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/sha256sums.txt
+    '0.29.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/alertmanager-0.29.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:6f138c38542a468a6669a88e3902151e76ca5790cab560b5e880bee5cf4a407a
+      # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/alertmanager-0.29.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:05fa12ebfa8eb4d8907d708cfc79900fee488cbef73b7fa64b59ee30e16a774f
+      # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/alertmanager-0.29.0.linux-amd64.tar.gz
+      linux-amd64: sha256:3b12d6dac67eef1cfbe42c6153f156e7b968e6f04298b4d966d51ba5e271a1b3
+      # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/alertmanager-0.29.0.linux-arm64.tar.gz
+      linux-arm64: sha256:1fee609a753abc91c06b120f19d0f47cd7ae127210c546ffb6afb2819ce62913
+      # https://github.com/prometheus/alertmanager/releases/download/v0.29.0/alertmanager-0.29.0.windows-amd64.tar.gz
+      windows-amd64: sha256:d25b761de43741645dd094160ae2e10bea76f46c95ed3ce9b2af4aa9b3184883
+    # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/sha256sums.txt
+    '0.30.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/alertmanager-0.30.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:244525cca9457879e67e67f94dc98ad3ee780075738c27bd648aeb5404b223aa
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/alertmanager-0.30.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:4ce78dec2f4aca1d020827ef8a5a440b84ebc857ec0ef713c32571845e33e02e
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/alertmanager-0.30.0.linux-amd64.tar.gz
+      linux-amd64: sha256:86fd95034e3e17094d6951118c54b396200be22a1c16af787e1f7129ebce8f1f
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/alertmanager-0.30.0.linux-arm64.tar.gz
+      linux-arm64: sha256:061a5ab3998fb8af75192980a559c7bfa3892da55098da839d7a79d94abe0b61
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.0/alertmanager-0.30.0.windows-amd64.tar.gz
+      windows-amd64: sha256:07d1aa685df055dbd34db7bf03d13ac82b4a2a3d5e348f387ed4c5b07705e168
+    # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/sha256sums.txt
+    '0.30.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/alertmanager-0.30.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:ac9f950dfa24ff3915f34306c92d0660ca0486bedbe383557bede90a0299d530
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/alertmanager-0.30.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9ea3c27b168280bce6ec11690e3640babe9f7e02a23e9b8c81d35fdff2e03105
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/alertmanager-0.30.1.linux-amd64.tar.gz
+      linux-amd64: sha256:79bc54258ba9b039e2c3a23b3bc3d74b699f29070f5d67c41d68d5323e309a26
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/alertmanager-0.30.1.linux-arm64.tar.gz
+      linux-arm64: sha256:50255f15d5019e08abe9bf53488689010ca489ff1d0cb8614ba1796fbba2988b
+      # https://github.com/prometheus/alertmanager/releases/download/v0.30.1/alertmanager-0.30.1.windows-amd64.tar.gz
+      windows-amd64: sha256:ca2e4208de785c46ce6f7db8f01a92ebe6fcefdef7727647955ef24e60889c66
+    # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/sha256sums.txt
+    '0.31.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/alertmanager-0.31.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:06b283c20810a724b2bb0f8a35cc6721f85d576d278ac44369fede5034af7458
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/alertmanager-0.31.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:343fe8343a24d3a657ae79d3d74c6d1b383f1a44f0587d41fbec7d63384f64aa
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/alertmanager-0.31.0.linux-amd64.tar.gz
+      linux-amd64: sha256:74fc59f4cb6bb2f17b72bbd23e18e067d558fa4529f0ee43603e26b8f495cede
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/alertmanager-0.31.0.linux-arm64.tar.gz
+      linux-arm64: sha256:662d5e8795d6245614c651d2015bc638e61fff1258d93e0e455cea51b52a18c3
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.0/alertmanager-0.31.0.windows-amd64.tar.gz
+      windows-amd64: sha256:81545c006c6558f1cde79af2990008b3b5fa9ff279337d0c9b3f136f23b1ec0c
+    # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/sha256sums.txt
+    '0.31.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/alertmanager-0.31.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:e27d8a72ba5c094ce37300ef0ef769ebeaa210cf463a0412ddb32b4a071e6ea3
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/alertmanager-0.31.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:d568f4b79d81f221d5510fe3942b2395392eff286918a11f25e81166ed9d3496
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/alertmanager-0.31.1.linux-amd64.tar.gz
+      linux-amd64: sha256:35191cbd9d4f8162458b78dd7e93990cccd246044d9a6f788adb1c66ac3ea07b
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/alertmanager-0.31.1.linux-arm64.tar.gz
+      linux-arm64: sha256:266dda88b64318c27847ef9af4ff450fc178c827550a8039420c5ca8657a4a8b
+      # https://github.com/prometheus/alertmanager/releases/download/v0.31.1/alertmanager-0.31.1.windows-amd64.tar.gz
+      windows-amd64: sha256:0fa9910284596d1ab30d8dc7e313ceee7e3a75982b89e26d83e0cac8524a015a
+    # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/sha256sums.txt
+    '0.32.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/alertmanager-0.32.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:62677aa272bbefb9f54b9c4aa654081b2c937c4476237cbf5860b727c1ad6660
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/alertmanager-0.32.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:8da98c4abb80fc417d41298f6b98f9d0ebf0fb41f582513ee04bb278a567b519
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/alertmanager-0.32.0.linux-amd64.tar.gz
+      linux-amd64: sha256:be72f50f6124ec53d944c0f100f8ec8108d969bade02fcc9f06a3068ff6c726f
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/alertmanager-0.32.0.linux-arm64.tar.gz
+      linux-arm64: sha256:7812e12699694974f57ecc0b0400913c6c0d90190630d4332a7994a44982b1ed
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.0/alertmanager-0.32.0.windows-amd64.tar.gz
+      windows-amd64: sha256:2695b1578c12e9287394e51aafe2db94ede8569e4a6e41006c825c87abb1b165
+    # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/sha256sums.txt
+    '0.32.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/alertmanager-0.32.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:4ace51175fda599e1d51862051f517ff70884a0537b36e79524ed46a194c3c06
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/alertmanager-0.32.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:4fd3d3d6156cbe76016583b852dc80beda7ee693d28ac27477a9b3da06d87a93
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/alertmanager-0.32.1.linux-amd64.tar.gz
+      linux-amd64: sha256:e3ba4a543111dd4bbf436838385cbf88108f0b128a723e61fe97d3569294ad4d
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/alertmanager-0.32.1.linux-arm64.tar.gz
+      linux-arm64: sha256:fff322eae493eabdec5c16dfdfb26b37508aaf3ca3238ab1ed1e5bebf3ff4cd9
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.1/alertmanager-0.32.1.windows-amd64.tar.gz
+      windows-amd64: sha256:3776827a3d964091f4782b220b6bda4aae9a8f135128a125e92c529c1b204250
+    # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/sha256sums.txt
+    '0.32.2':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/alertmanager-0.32.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:5f9fa961a03278e17733517c03f674f92938a0f96f63617739df68c44df785ce
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/alertmanager-0.32.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:837e2be3b0086070080a23c2328c604f7f9b08e11d9ef59dcc4455a7068e74c5
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/alertmanager-0.32.2.linux-amd64.tar.gz
+      linux-amd64: sha256:842f30671734e9920327aa8308e19aea7bb79c2b9905e941d83236267f87b13d
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/alertmanager-0.32.2.linux-arm64.tar.gz
+      linux-arm64: sha256:1f223735c43bd60d4f6d5663169b8ecbb07282751431e19a64f6afa29616b66d
+      # https://github.com/prometheus/alertmanager/releases/download/v0.32.2/alertmanager-0.32.2.windows-amd64.tar.gz
+      windows-amd64: sha256:61813732b8081d6ae82e3c9de4cfb763ea7cc56b3553ea4d913cbb302c28d1a8
+    # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/sha256sums.txt
+    '0.33.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/alertmanager-0.33.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:eedaa57a6c9f8a67b5bdbc5658c060247685a72364625c8c85e12a7a76845d92
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/alertmanager-0.33.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:597fbbb6c22d75755560377381326b52f9aad1f1a1dce746daccf357f502cda5
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/alertmanager-0.33.0.linux-amd64.tar.gz
+      linux-amd64: sha256:8ce11c42e8a6dfbbf93a59c0b193cb1329210b36d0c7ef3df7b745608675a1d1
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/alertmanager-0.33.0.linux-arm64.tar.gz
+      linux-arm64: sha256:d01853efe9c61a7009e55d8df98f0f4c9e9b9c58130be177c5812203fd7bfa81
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.0/alertmanager-0.33.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4a7a5ea8a11b0bdb69a9658cfd14ac9b89c66a4c008949a0ca5cc60fac8283e9
+    # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/sha256sums.txt
+    '0.33.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/alertmanager-0.33.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:a61b1650d57b5afb5fd9078c0564a35f6afce1ead3bd2848a04b63ea75d4c012
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/alertmanager-0.33.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a94fbe54029aefdf6e9d09db787cd6b7c77da55689990b854a90c57460e63a13
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/alertmanager-0.33.1.linux-amd64.tar.gz
+      linux-amd64: sha256:93d802cba6a8d27239d747ce117df7648d326ab67394e32247540b030e9842ba
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/alertmanager-0.33.1.linux-arm64.tar.gz
+      linux-arm64: sha256:50b32a346c3c29da411643dfa84990440e8fd03800380d7e664f22a863b7a0cf
+      # https://github.com/prometheus/alertmanager/releases/download/v0.33.1/alertmanager-0.33.1.windows-amd64.tar.gz
+      windows-amd64: sha256:a6057b7515d5d69e99b23abd4ca24b4e72d028fbb9ce63a3469043438eda16ae
+    # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/sha256sums.txt
+    '0.34.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:2c76c6bb30f030296cbfbf803bfd99494987197fcb8743f73ef5f351d568ce97
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:0cb31efe439c58ab77594b62a28f9de95f2d08beccf0f11eba4b822b2f549b82
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.linux-amd64.tar.gz
+      linux-amd64: sha256:19c75a11d8c03dc4ade7abdbddfb3a8f28c9e7b000d0849cda0cd71dffd74a03
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.linux-arm64.tar.gz
+      linux-arm64: sha256:a96ef16598ddc58e84d28167b3352b30e3205698d76c56ef467e4504d7664da4
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.windows-amd64.tar.gz
+      windows-amd64: sha256:5e52bce013a5d8cf81748b007e03c8fcff3f51842548c92f9b690bc75ad851a6
+    # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/sha256sums.txt
+    '0.34.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/alertmanager-0.34.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:9f3a3806c81a2ef3546fea9bae3dd39abcf2206edd112c9433133a9355875fce
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/alertmanager-0.34.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a3941879f340ef12a4cc1a479c82bd8520611265ea8d1ee25c88bd5f944d8293
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/alertmanager-0.34.1.linux-amd64.tar.gz
+      linux-amd64: sha256:265b9d1e55ef0d5306a436018af6d2b686c2ce051f03d968f7464ecb1372a7e8
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/alertmanager-0.34.1.linux-arm64.tar.gz
+      linux-arm64: sha256:d98d6cbaf52151c7e76e24355fec88b11cebcb9875d4cdd8b76ddce7a7e5535c
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.1/alertmanager-0.34.1.windows-amd64.tar.gz
+      windows-amd64: sha256:e09f8beeecafc765cff9822ba1327e657b7e02154b830d38c6190f3f4cf012e3
+    # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/sha256sums.txt
+    '0.34.2':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/alertmanager-0.34.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:fa5a50303c58771c261fcbed4cf5f9a852cf2c6064942adbd92c6859c65c5f93
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/alertmanager-0.34.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:dc1fcd4ad3e8bef111683eaf385aa5b2b02493277bca9126c129e0a39fc68a4f
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/alertmanager-0.34.2.linux-amd64.tar.gz
+      linux-amd64: sha256:17ee14acd0f6ba6e25a436ff223d9c17ddd5cf484f543ad12f0932eaa89ba186
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/alertmanager-0.34.2.linux-arm64.tar.gz
+      linux-arm64: sha256:5aaad82e3d167c30c06ce7d38677d2892a6f66f4c3613ea17af7481750fdd0b0
+      # https://github.com/prometheus/alertmanager/releases/download/v0.34.2/alertmanager-0.34.2.windows-amd64.tar.gz
+      windows-amd64: sha256:c00bdaf2b7442111a2333032ef38af0a3c9baed2275261c8ebe80da8a7f6fde6
+    # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/sha256sums.txt
+    '0.35.0':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/alertmanager-0.35.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:7b39d9f48640186e7af4cb92bcc071fecfad54f90b43d8cd7dac92f20f511df9
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/alertmanager-0.35.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:06c0700ebdee77688eddc12e1c71c52e88efbb348f832ecb7a9ff699f9106fba
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/alertmanager-0.35.0.linux-amd64.tar.gz
+      linux-amd64: sha256:6c7752a903c40c8a749e0b29df9240437e4fbb8228068d0af8807377db32addd
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/alertmanager-0.35.0.linux-arm64.tar.gz
+      linux-arm64: sha256:b7a8a69f849c6f837348b05476195862152f9de8eae338eb36ab29801d341654
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.0/alertmanager-0.35.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4f40c899c578b6b6279ea72afc204c594b2e6f1d69ebcf24029105fa37a4252f
+    # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/sha256sums.txt
+    '0.35.1':
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/alertmanager-0.35.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:cf13ed90ced6bbde4d5d4ada0dfe43a71a6c12eff4065755492826468b0d396a
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/alertmanager-0.35.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c4d75dabccde271a4cb9d1df07386776070c0c60bc4e3e9888278067bba43455
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/alertmanager-0.35.1.linux-amd64.tar.gz
+      linux-amd64: sha256:626bb9ae4486e14044705a6d6a0394f2ad8e3bf40df918f18f15b3d3775aa069
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/alertmanager-0.35.1.linux-arm64.tar.gz
+      linux-arm64: sha256:780c75de6941bcb31f2663679d190c9b62a714f5de5fb1e449213b4240e1279c
+      # https://github.com/prometheus/alertmanager/releases/download/v0.35.1/alertmanager-0.35.1.windows-amd64.tar.gz
+      windows-amd64: sha256:e90537203becefa6208b3d50e49a782b086955c4de4ccceeaa7be348c99fb45e
   blackbox_exporter:
     '0.14.0':
       darwin-amd64: sha256:a371d0496adb5d62368d6606928c5effd318d1387f6b9a9998f8d0333492645a
@@ -557,6 +1049,90 @@ prometheus_installer_checksums:
       linux-amd64: sha256:81b36cece040491ac0d9995db2a0964c40e24838a03a151c3333a7dc3eef94ff
       # https://github.com/prometheus/blackbox_exporter/releases/download/v0.24.0/blackbox_exporter-0.24.0.windows-amd64.tar.gz
       windows-amd64: sha256:8e3a487e223ed2e6827a5a7e45acc5593b09338dad46263fef4f3e91670c3daf
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/sha256sums.txt
+    '0.25.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/blackbox_exporter-0.25.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:279a31e1225794dea88bddb856fa3f7a6958ced829b143c300c4828ebaef9359
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/blackbox_exporter-0.25.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e2ca273373e88c7e1cc4fa4e60a3f86bb4fa2adf951378104b0c05644c9a2f72
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/blackbox_exporter-0.25.0.linux-amd64.tar.gz
+      linux-amd64: sha256:c651ced6405c5e0cd292a400f47ae9b34f431f16c7bb098afbcd38f710144640
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/blackbox_exporter-0.25.0.linux-arm64.tar.gz
+      linux-arm64: sha256:46ec5a54a41dc1ea8a8cecee637e117de4807d3b0976482a16596e82e79ac484
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.25.0/blackbox_exporter-0.25.0.windows-amd64.tar.gz
+      windows-amd64: sha256:3d6b5a41e7c4c90a81cf0c0941cfe0c943666b33e20c96d5ca4fc6f442cf1fd9
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/sha256sums.txt
+    '0.26.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/blackbox_exporter-0.26.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:9fd703a48e66302cff71561cb7614ece2b32205686e49b28b884ee035b5e4ad6
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/blackbox_exporter-0.26.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:3a02294d4d51508b7748adce7c48d2e3b75c3e31bf5650f2c6c21890eac6e0a1
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/blackbox_exporter-0.26.0.linux-amd64.tar.gz
+      linux-amd64: sha256:4b1bb299c685ecff75d41e55e90aae8e02a658395fb14092c7f9c5c9d75016c7
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/blackbox_exporter-0.26.0.linux-arm64.tar.gz
+      linux-arm64: sha256:afb5581b1d4ea45078eebc96e4f989f912d1144d2cc131db8a6c0963bcc6a654
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.26.0/blackbox_exporter-0.26.0.windows-amd64.tar.gz
+      windows-amd64: sha256:8f14aecf320b753b95a6b56e244f4dccbcc3c4145083bbe365837a0290f0a732
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/sha256sums.txt
+    '0.27.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/blackbox_exporter-0.27.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:5667c9af5fee411e6622df0df5f614758ef68f8650c29239d99e8844b0671bca
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/blackbox_exporter-0.27.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9c7d70028bd8e9a916aaeee1073f5c622fcdeea42b3a3400fe083e9be9ed9e1e
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/blackbox_exporter-0.27.0.linux-amd64.tar.gz
+      linux-amd64: sha256:507a77ff411822fd6b543e8b8d9e00e1cc49408df465588cd746753bf05046e2
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/blackbox_exporter-0.27.0.linux-arm64.tar.gz
+      linux-arm64: sha256:618f0ce44ecec617d5aab28f7e4cb930b41b45fcd3d899536d2b9653fc176e5a
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.27.0/blackbox_exporter-0.27.0.windows-amd64.tar.gz
+      windows-amd64: sha256:891de16497b7aef1ab8429b73bfb286ebf10cb5a7fcc295a00209251557b0e4a
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/sha256sums.txt
+    '0.28.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/blackbox_exporter-0.28.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:12d7a3010235862d073bbb111b997870a50070bcda3b912bca8f0095cfda23c6
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/blackbox_exporter-0.28.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ec6c70ccca92e209dd22be76a4fa244f4bd31afdae3ddb2bb082144100ec52bb
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/blackbox_exporter-0.28.0.linux-amd64.tar.gz
+      linux-amd64: sha256:caf5d242fb1cf6d5cb678f3f799f22703d4fafea26b03dcbbd7e1f1825e06329
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/blackbox_exporter-0.28.0.linux-arm64.tar.gz
+      linux-arm64: sha256:63312be0983d85e5109710a7dc93df3051157ae581853fa3655d171cc1b2806e
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.28.0/blackbox_exporter-0.28.0.windows-amd64.tar.gz
+      windows-amd64: sha256:648338431cfdb182f984145b7d5dc094a65e78da1ef8e6d49283764d7190a796
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/sha256sums.txt
+    '0.29.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/blackbox_exporter-0.29.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:8c30ab992dbe8d2bdde45654df2c3dbbd0ceed6f951ddbbbfbb1c1138e09b1b7
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/blackbox_exporter-0.29.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:5f4f1407f9f67a5c9a6df67803bb3a508df0a818fec885bf9790d141ac7e8c2e
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/blackbox_exporter-0.29.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5512929259bb6164f68ebe20ce433ec43b8609e3a79c95324f5020e931488fb4
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/blackbox_exporter-0.29.0.linux-arm64.tar.gz
+      linux-arm64: sha256:743c490a2386c5b77ad13e7af30cde48651c03ffe9f61d39b99c578baa7e8e34
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.0/blackbox_exporter-0.29.0.windows-amd64.tar.gz
+      windows-amd64: sha256:c10c352bdbcddcadcdef5d3f82ad935766479725719a5b84c6b402cdbd639d57
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/sha256sums.txt
+    '0.29.1':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/blackbox_exporter-0.29.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:bcee83ca8d5fdf6d9d80eac9cc6bc959304fdc30f60e1c7415ca25f84e7650b5
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/blackbox_exporter-0.29.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c47f7e5cd01fe105daab389a743b11b059bf5624ffeefa77b722586bbb0f30ab
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/blackbox_exporter-0.29.1.linux-amd64.tar.gz
+      linux-amd64: sha256:b82b81839e6317e84fdd367f46d7ddd3b773fa09cbe2e3d5633a59171d741e76
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/blackbox_exporter-0.29.1.linux-arm64.tar.gz
+      linux-arm64: sha256:c597b0d442c02c0f2c8f691cbc7784216c786fada28f300c7b914e1f94523834
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.29.1/blackbox_exporter-0.29.1.windows-amd64.tar.gz
+      windows-amd64: sha256:e6a99ad06d9a4cd8392dab30e3102fe21716ab771cd5bb089d16bbf36d961e7b
+    # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/sha256sums.txt
+    '0.30.0':
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/blackbox_exporter-0.30.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:6d94e10c1351f51d488df6e8f3b313ba6d3c130ebb4e9c2ba249ddffe5de1463
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/blackbox_exporter-0.30.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:cd41337117970f7a914e6298ca8602f7723ef4beaf4ddd5859023f34eeae4897
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/blackbox_exporter-0.30.0.linux-amd64.tar.gz
+      linux-amd64: sha256:91a606bba48670aa51ec451180758c9ceaf64beacfc4fc7b717b74a25338845c
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/blackbox_exporter-0.30.0.linux-arm64.tar.gz
+      linux-arm64: sha256:ce1ded666c258996aa6370aa30425206d1bac49ee8da9d3b93f80f21a60b2311
+      # https://github.com/prometheus/blackbox_exporter/releases/download/v0.30.0/blackbox_exporter-0.30.0.windows-amd64.tar.gz
+      windows-amd64: sha256:c2b61af2d4a4f618372456440449236368fe14691fe8bfe04df51ae011984584
   consul_exporter:
     '0.4.0':
       darwin-amd64: sha256:75641783938967c11c18d6d340028ff2dce7ad0ae5e300fa631b813cc6ea9647
@@ -611,6 +1187,42 @@ prometheus_installer_checksums:
       linux-amd64: sha256:0c038c7d224f27da3fa56cb0d7353caa8584fdcc874530f475a65ef35fb1ddd5
       # https://github.com/prometheus/consul_exporter/releases/download/v0.11.0/consul_exporter-0.11.0.windows-amd64.tar.gz
       windows-amd64: sha256:d884d77ffebef5dff73caf350596b82ee2cb9e9e28f89418b476703b8e269c67
+    # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/sha256sums.txt
+    '0.12.0':
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/consul_exporter-0.12.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:f6be7807f21ad987023cd756faa921a37caf62a1e1ff0d2943214c88948aaed2
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/consul_exporter-0.12.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:6115417c21c7fea629e8057690a2bd8f7bcf9ffc29019043e8ea6c4876c2b534
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/consul_exporter-0.12.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5fcf6b2baf183a5a9e688826416fc11025b63989b30ad0af20edc3b7143e0144
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/consul_exporter-0.12.0.linux-arm64.tar.gz
+      linux-arm64: sha256:0e3de18e84381aea93929839a428e61d400025594cc1f6712dc5b07b4846c5fd
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.0/consul_exporter-0.12.0.windows-amd64.tar.gz
+      windows-amd64: sha256:29b6949144c320492a647f5660a7dca4b652c390949febba2675cf127e3da505
+    # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/sha256sums.txt
+    '0.12.1':
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/consul_exporter-0.12.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:94ca531342d79573894c9a253796ff0480f676e6805dd2e480f7927116a8894e
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/consul_exporter-0.12.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:db28b05ea92f0060fe7c7ac25aeec31ef82e457761b0c89cc21bf4e964c33c1e
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/consul_exporter-0.12.1.linux-amd64.tar.gz
+      linux-amd64: sha256:ea385176714dc6692c44ccedeb3c23f66d410a4820ae51179a62db9de56eb54d
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/consul_exporter-0.12.1.linux-arm64.tar.gz
+      linux-arm64: sha256:f7573834a313c3cc3e44947b657f53102366cb5e00788fd9db5dda617adef351
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.12.1/consul_exporter-0.12.1.windows-amd64.tar.gz
+      windows-amd64: sha256:f4bb1ca7623a27bc12a9c88bba51888973b5eb219c8661f1d42c6471a11f3f91
+    # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/sha256sums.txt
+    '0.13.0':
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/consul_exporter-0.13.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:c60739251dc50cbc9bf3fdeeb9e91a46abd50653d7a5df9091836ce02d7f91e0
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/consul_exporter-0.13.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:7b6d68a2a2222489416b3f1c9c2219956bdded7bdc456808c33c6997854b6920
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/consul_exporter-0.13.0.linux-amd64.tar.gz
+      linux-amd64: sha256:2a8da4147330c6e19c9665deca1c419d507e100de6c8b7c58c0715ff25453773
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/consul_exporter-0.13.0.linux-arm64.tar.gz
+      linux-arm64: sha256:a5ecc969647cc67f171eff13468e25fe713f95a8af4135e1c0cf716a64c5474f
+      # https://github.com/prometheus/consul_exporter/releases/download/v0.13.0/consul_exporter-0.13.0.windows-amd64.tar.gz
+      windows-amd64: sha256:04e6145c770ea96141d72d3fa1594dcf6c5761bf1960b051a0d7436e12230d1c
   graphite_exporter:
     '0.6.2':
       darwin-amd64: sha256:f9c0aa745502c0ab01fdcca29181801810202e0aed512a9aa9a37bb4be88a919
@@ -700,6 +1312,54 @@ prometheus_installer_checksums:
       linux-amd64: sha256:f73bc31ba1707312e6e6bacf7681bde02461f578e497f5bab811cf4e545ca573
       # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.0/graphite_exporter-0.15.0.windows-amd64.tar.gz
       windows-amd64: sha256:7eba41374955c8e31b0fcf7dd124c58ae1c213b59cd28baa14a9c8193c9c79da
+    # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/sha256sums.txt
+    '0.15.1':
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/graphite_exporter-0.15.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:b9e66c37d60437636b87bfb2885960d22dfa5b92e9f17b0f10ccaef366463121
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/graphite_exporter-0.15.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a296c530ee396da0e800d5e9c1ec6365cb6f9a3a8b3d0d05685adb93a52d667c
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/graphite_exporter-0.15.1.linux-amd64.tar.gz
+      linux-amd64: sha256:fba0deb095e1bd16a60df2b7e502a853791855d268710897ed2e9c9f5461eb5e
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/graphite_exporter-0.15.1.linux-arm64.tar.gz
+      linux-arm64: sha256:717f840569cb710f8a5f1879be8ef40154a05ec2cd6ef079eac7e9d26c4d53c3
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.1/graphite_exporter-0.15.1.windows-amd64.tar.gz
+      windows-amd64: sha256:6b102cb1f7e084560d170359a15cf537a19b3332c8fadf12c37bef6684362faf
+    # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/sha256sums.txt
+    '0.15.2':
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/graphite_exporter-0.15.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:c75f7c1ccb6ab6256da63cbfec0b286d1bc6ae0f74aa90646af52df3077eedb5
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/graphite_exporter-0.15.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e395dd3b74a7eebcbd05210d5323d7a087c5aefd4c27427d05211948ec277109
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/graphite_exporter-0.15.2.linux-amd64.tar.gz
+      linux-amd64: sha256:8dffff73ee20de6280d2913174d44e802e979bb388a6432e12dbac50a416620d
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/graphite_exporter-0.15.2.linux-arm64.tar.gz
+      linux-arm64: sha256:2625387aa66e8254a6ca9d0c614b626955869349804dfe90c5308a29a6b84a94
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.15.2/graphite_exporter-0.15.2.windows-amd64.tar.gz
+      windows-amd64: sha256:7679bdfa11bc2aee8765c9486f9d54bb8431254036536e52a2d1ea48254f7d2b
+    # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/sha256sums.txt
+    '0.16.0':
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/graphite_exporter-0.16.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:b9c1eff6bd5dcb61d4106ab61fd29518561a7b63d5b8c71000f8ad09baaf6e28
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/graphite_exporter-0.16.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:acafc449dcdccc795fc3dff8d8832fa90bd6930f5c6a4a2305f5e8ee419f7ffa
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/graphite_exporter-0.16.0.linux-amd64.tar.gz
+      linux-amd64: sha256:129acf14bb62dc32596ff8aed40a526a66260b2736801bc546be407436dd32d8
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/graphite_exporter-0.16.0.linux-arm64.tar.gz
+      linux-arm64: sha256:bcdd1eb0ff0b974c93bc4d5c6b2c92140f63215c98aafb0379dff9bf82c776db
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.16.0/graphite_exporter-0.16.0.windows-amd64.tar.gz
+      windows-amd64: sha256:290bfc56ac789e8fe19551bc53ed979a06d30b9d00bab17ae4d97d075645cf3e
+    # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/sha256sums.txt
+    '0.17.0':
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/graphite_exporter-0.17.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:753fc6b0668aa8ca1c64020150dee49a51e95b3f87518d6b1f21b983cbc54680
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/graphite_exporter-0.17.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e59aae0aa4d3b42002bbd9023442866ad9f1beb9c33f28598539155c43947db7
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/graphite_exporter-0.17.0.linux-amd64.tar.gz
+      linux-amd64: sha256:109c1f946b1798fe1c9c697d1c6f5d939f5b3c21f43408c14be54b9f3e60c469
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/graphite_exporter-0.17.0.linux-arm64.tar.gz
+      linux-arm64: sha256:95d49e7fa0117eb6a87d2e55409aa57e82ee6161154a6c63a9a3cfc603c3f435
+      # https://github.com/prometheus/graphite_exporter/releases/download/v0.17.0/graphite_exporter-0.17.0.windows-amd64.tar.gz
+      windows-amd64: sha256:e49deb06eda1b579da358d7ce82eb5e0b8be424fc17de44bcfebbb209177eb9e
   haproxy_exporter:
     '0.10.0':
       darwin-amd64: sha256:8fdb8bb182586c57e5892816a02846bae0998916765d22bb81b2c444a3565862
@@ -733,6 +1393,18 @@ prometheus_installer_checksums:
       linux-amd64: sha256:98e3fb3c2857ba001a5435c990360da5c0e409d65ca7f25599ed13e4e702058d
       # https://github.com/prometheus/haproxy_exporter/releases/download/v0.14.0/haproxy_exporter-0.14.0.windows-amd64.tar.gz
       windows-amd64: sha256:a53c9407564eb2ffbe6067b3965cddb94616b7b728b027fce81ba7f48084e4f1
+    # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/sha256sums.txt
+    '0.15.0':
+      # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/haproxy_exporter-0.15.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:d9b8d757e2e6437376f3cdd39726b65ba494fbcb531a70c88f8fc123e2d44cb7
+      # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/haproxy_exporter-0.15.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:428ce46258ce2519be592683e4bca9ba46450dc859fb040a14606ba0bfd46243
+      # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/haproxy_exporter-0.15.0.linux-amd64.tar.gz
+      linux-amd64: sha256:ac200872b734e2f9c0211997f7f9c0ca5ad6522996c37aed39a732d5f3c0de16
+      # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/haproxy_exporter-0.15.0.linux-arm64.tar.gz
+      linux-arm64: sha256:58dfc17236c8a6f74ccdc290de976a0aa79d50e47a8d1b35bde038190391ce5d
+      # https://github.com/prometheus/haproxy_exporter/releases/download/v0.15.0/haproxy_exporter-0.15.0.windows-amd64.tar.gz
+      windows-amd64: sha256:346cea46a65cba1ed70df41198b5e9b4adef548710535226c47037536a7ad20c
   memcached_exporter:
     '0.5.0':
       darwin-amd64: sha256:e10685cca5ffd8a3a7574b3dc096dc7418f34906abd399f881be06dd38be62cb
@@ -787,6 +1459,138 @@ prometheus_installer_checksums:
       linux-amd64: sha256:11219035ad3cf63b174d04f52df7188fad8cd7a271631fba97a0e61b4d5e597f
       # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.2/memcached_exporter-0.14.2.windows-amd64.tar.gz
       windows-amd64: sha256:2b19a867a3c0086b5db01b586f7ec297081fdf9faa68105a46424e3bfeaa60c9
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/sha256sums.txt
+    '0.14.3':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/memcached_exporter-0.14.3.darwin-amd64.tar.gz
+      darwin-amd64: sha256:610ad7480af9f272ee7e08c539d56ba7ab6dec5a96d4ed7f5de08853cf369620
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/memcached_exporter-0.14.3.darwin-arm64.tar.gz
+      darwin-arm64: sha256:af998423b5dbe9bf52dcc3f5eb631b49d5308a3249a8935167908fe34c3ae8f2
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/memcached_exporter-0.14.3.linux-amd64.tar.gz
+      linux-amd64: sha256:fe48a171a785c7906730c1384171231ee0a58c32e7d88e14641cf2f95ee65267
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/memcached_exporter-0.14.3.linux-arm64.tar.gz
+      linux-arm64: sha256:523608617f78db64b60073ebb3168184b5abbb493bb6872e26934f9938524ed7
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.3/memcached_exporter-0.14.3.windows-amd64.tar.gz
+      windows-amd64: sha256:94fa675e2d52eb50b362ce5339b6de8f8c75d5e309fdeb62da29be099b8a3586
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/sha256sums.txt
+    '0.14.4':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/memcached_exporter-0.14.4.darwin-amd64.tar.gz
+      darwin-amd64: sha256:bdcb3b436ee9a521c22fb499563bd06681db1f4aca86aa10c768dea949597415
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/memcached_exporter-0.14.4.darwin-arm64.tar.gz
+      darwin-arm64: sha256:96ce3a6becab1930782009fc463e6b11eda3b43d46f65df2dc31f7ec09f1b9e2
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/memcached_exporter-0.14.4.linux-amd64.tar.gz
+      linux-amd64: sha256:e61b9f15959218a38c49b9ba919fca0a3e36e7edf9c607aabcf1ccbbd3b8cc59
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/memcached_exporter-0.14.4.linux-arm64.tar.gz
+      linux-arm64: sha256:9a28b57bd217e80acd1cdc86cef97e32058f3b2cce75f79baa13b42a27b7291a
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.14.4/memcached_exporter-0.14.4.windows-amd64.tar.gz
+      windows-amd64: sha256:32279d65e031afda2218ee08bd409b710ffb99fc8f03bb1b412ace275b577c58
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/sha256sums.txt
+    '0.15.0':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/memcached_exporter-0.15.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:4cdaf60ab7393acc40ce2f39a5ddf99f549f8c0261594882aca7ec0fa1f6919c
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/memcached_exporter-0.15.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:16367a896026220407e1f6193d107acfd8801fde650d21e4e45f4bf8f2f333ed
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/memcached_exporter-0.15.0.linux-amd64.tar.gz
+      linux-amd64: sha256:d628bd8119b8e69696f61bdf6736490962d5abd52d35207b58a547447aa4e74f
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/memcached_exporter-0.15.0.linux-arm64.tar.gz
+      linux-arm64: sha256:1ec401184ed207c40e8ab8323f46d116f6ff7654ea4040fe0d786af237c5df8d
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.0/memcached_exporter-0.15.0.windows-amd64.tar.gz
+      windows-amd64: sha256:84080623de75a91bf848f0f6b0614334a3b25fa045a2f67441c48b1d27eb9350
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/sha256sums.txt
+    '0.15.1':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/memcached_exporter-0.15.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:9d03a5058c6ae8d1fc134a66d037a6f91380db219e7050d8b8c9c86abc03cba5
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/memcached_exporter-0.15.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:5cc047bf52da2bddda1a33c186c2ee1ee4eb8ac416d7d7c91b8e9ce1ee199800
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/memcached_exporter-0.15.1.linux-amd64.tar.gz
+      linux-amd64: sha256:a4761dc704bdc69af34c9258f5518aa94e18b59cb604a09e814f63613981b9f6
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/memcached_exporter-0.15.1.linux-arm64.tar.gz
+      linux-arm64: sha256:bb2e006662561e0a2cb5a4ba58d5059d1756267bbd224662fc4d632c2acd107f
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.1/memcached_exporter-0.15.1.windows-amd64.tar.gz
+      windows-amd64: sha256:bac24a7de85bc87e66e0b75b2ca5a25cd7d7b4241ed7fce3de461e863a58fb4b
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/sha256sums.txt
+    '0.15.2':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/memcached_exporter-0.15.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:0b8d6a0f38d6229eea54943eedf0dc1274c160c748a86a5b2ce0b46a50deab59
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/memcached_exporter-0.15.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b3226f70ca6a21aef006cd0e047ebf276f4adbee22b21c71c9326014f9510d24
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/memcached_exporter-0.15.2.linux-amd64.tar.gz
+      linux-amd64: sha256:c89b373f988b11c7cf5f878737bacd9ac716f9dad5a8266539d9fbf26479becc
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/memcached_exporter-0.15.2.linux-arm64.tar.gz
+      linux-arm64: sha256:12e00887a23c1aefe0d1e43e92cd086c7361dc1665e8b69f3d47923a14704415
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.2/memcached_exporter-0.15.2.windows-amd64.tar.gz
+      windows-amd64: sha256:f3245d88a622eabafa68978e557b0664db0048073f72b64139b44cc0d500f7c5
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/sha256sums.txt
+    '0.15.3':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/memcached_exporter-0.15.3.darwin-amd64.tar.gz
+      darwin-amd64: sha256:261251488dc37c79c1719d7eb1aa4ccae81c68714edadc6ebbe08d06dae7921e
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/memcached_exporter-0.15.3.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ae2006dd9fb05c6a764855c01a8ad2fcfa483ab2d8df07c85478f5ab0e49ef8c
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/memcached_exporter-0.15.3.linux-amd64.tar.gz
+      linux-amd64: sha256:7e4eb9f4af3971918fbfd35fa31b74dc08b2a728f488f934d8c7c7ecced2c85f
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/memcached_exporter-0.15.3.linux-arm64.tar.gz
+      linux-arm64: sha256:8565c24a80e30e189479b1092d23a7cc9173fc3f3591881b34ed99c62c3ead6f
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.3/memcached_exporter-0.15.3.windows-amd64.tar.gz
+      windows-amd64: sha256:603959507fa5395776d3a2af1f211e6be01ea676741cd590dfdfe3f3684abd50
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/sha256sums.txt
+    '0.15.4':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/memcached_exporter-0.15.4.darwin-amd64.tar.gz
+      darwin-amd64: sha256:9e59785e570476fab84360fea9dcb1384a8dec01a3e3e4fe1961ff0cfe1c9741
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/memcached_exporter-0.15.4.darwin-arm64.tar.gz
+      darwin-arm64: sha256:36f424d9a1c347f578a628cf1262c2d168ca60d1f03c9a0a81e5cccbca38800b
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/memcached_exporter-0.15.4.linux-amd64.tar.gz
+      linux-amd64: sha256:a404df6774cb70de0f7586d533e6bc2ae93378a2577b1180ba57132edaa79c0b
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/memcached_exporter-0.15.4.linux-arm64.tar.gz
+      linux-arm64: sha256:8a29f82ecda7e3dfa30c3e0c29fd41fb675420d0c1f7a52620c9731da6a77754
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.4/memcached_exporter-0.15.4.windows-amd64.tar.gz
+      windows-amd64: sha256:6b7a6f018cbc8a479ed021e2c4105ca80f264454766b58c6dc5d4325e0df5b23
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/sha256sums.txt
+    '0.15.5':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/memcached_exporter-0.15.5.darwin-amd64.tar.gz
+      darwin-amd64: sha256:db95bda0889b13531e7b09e3bcb26eb0af56fd1df70a0ba7c5ebb65c9b22d2ec
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/memcached_exporter-0.15.5.darwin-arm64.tar.gz
+      darwin-arm64: sha256:673df34981b54c44acdc3246c195536b77b326b5a0f49e9159566210a9cfbb02
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/memcached_exporter-0.15.5.linux-amd64.tar.gz
+      linux-amd64: sha256:5b82e6579b77fae00683d10d5923329173925a5abd95a799f5489a66136b884c
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/memcached_exporter-0.15.5.linux-arm64.tar.gz
+      linux-arm64: sha256:609e6d7484f22fd9e405c0022a9e2d7f86eedef1cfa55772231528271082aeae
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.15.5/memcached_exporter-0.15.5.windows-amd64.tar.gz
+      windows-amd64: sha256:35b4900e52b1503c33a392ca8f7bedc133a8fe18c3dbdf7abbb5929e57ae4425
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/sha256sums.txt
+    '0.16.0':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/memcached_exporter-0.16.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:a3adb18e9fb492b6018d7f150d55ed2673b82aa7a4b2f57365a54e69fd953bc2
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/memcached_exporter-0.16.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:7a46ec5dab6b3db95f3e952fa3bd8a8d786065f69b2a06782191b23f410c278f
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/memcached_exporter-0.16.0.linux-amd64.tar.gz
+      linux-amd64: sha256:ec669cdce5258e48e0b3747719bb60c0f91d74a21fd4033ec259e80db6c0b0ed
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/memcached_exporter-0.16.0.linux-arm64.tar.gz
+      linux-arm64: sha256:c3ff12346f47e87b2f8ba35c0ddde5f557851a5a1886b3a2776f9a23209ce0db
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.16.0/memcached_exporter-0.16.0.windows-amd64.tar.gz
+      windows-amd64: sha256:10378bba5bb0dd4be0c80e1a5b7d77a285b000f0d7099b34dbae59c7fe88e6f8
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/sha256sums.txt
+    '0.17.0':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/memcached_exporter-0.17.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:de3d57bb943b8ae91ec157c9171a191e390c35d082f94a3bda20d6adda779e4e
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/memcached_exporter-0.17.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:119aeab016be57ffd10a5734aee27cf9df2018015639babb3bd5459da8273a78
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/memcached_exporter-0.17.0.linux-amd64.tar.gz
+      linux-amd64: sha256:40e85262e4340a56fa7cc96722cd596d25ed76ab501459b0b42f1f8e0562d0d1
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/memcached_exporter-0.17.0.linux-arm64.tar.gz
+      linux-arm64: sha256:d1abf0ef1196ff5de5cf3462eb962b4a3d6733327951ae6d81c062902b5f2a60
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.17.0/memcached_exporter-0.17.0.windows-amd64.tar.gz
+      windows-amd64: sha256:8b07fb009652472842ca8e3911c40512812186a149958c0ff10837f32fcc2342
+    # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/sha256sums.txt
+    '0.18.0':
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/memcached_exporter-0.18.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:b73ae0ff02e2382ad825884c6d9effe09493fb128d3f0a124a751c4f99a111ed
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/memcached_exporter-0.18.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f2098fc543f2fbc39e5ef71de0a45e2a880278b7d6434f60394457cef57ee5b7
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/memcached_exporter-0.18.0.linux-amd64.tar.gz
+      linux-amd64: sha256:a8138e95dcd7ab2681b825fd77f365ce3378f99a107fb493bbdca80fc2dc92f8
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/memcached_exporter-0.18.0.linux-arm64.tar.gz
+      linux-arm64: sha256:1dd7aa32b81d6729d8fc00a31d10d8c49e20cb2bee7d35497c04cce7634b5dd2
+      # https://github.com/prometheus/memcached_exporter/releases/download/v0.18.0/memcached_exporter-0.18.0.windows-amd64.tar.gz
+      windows-amd64: sha256:49d435e01f4d000a5dce99baf7941fda69c54fc2dddb7102ab360c9c2d2e556e
   mysqld_exporter:
     '0.11.0':
       darwin-amd64: sha256:8e0a7d8847790d6dcdcf392e6dd227458a7bcaa1e0890cc6326fdf956421f2a7
@@ -827,6 +1631,102 @@ prometheus_installer_checksums:
       linux-amd64: sha256:85ea5bc68e1b9f466c1df10ff016652dd210371d42245e012b876265e89ae29d
       # https://github.com/prometheus/mysqld_exporter/releases/download/v0.15.1/mysqld_exporter-0.15.1.windows-amd64.tar.gz
       windows-amd64: sha256:a48abea93dd12bd372d81d70b1bb5229d3f6be5c650b79c806808b4bc7d4f468
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/sha256sums.txt
+    '0.16.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/mysqld_exporter-0.16.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:68f527785bff33c4fac04500e72c72e3f9231220fb885cf313c8a021a381957e
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/mysqld_exporter-0.16.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c5a95cdb11d1d01e9247349217931360afca284489eeba3066cb320af01bcdca
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/mysqld_exporter-0.16.0.linux-amd64.tar.gz
+      linux-amd64: sha256:32fe0b59ef3f52624a1958aaf6b8855f27c2b492a7026d62a975bbd251be209d
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/mysqld_exporter-0.16.0.linux-arm64.tar.gz
+      linux-arm64: sha256:9ffc6e107bd122e68a95fa5c194bc3fc257104fef6ed720a26a240cd608c777b
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.16.0/mysqld_exporter-0.16.0.windows-amd64.tar.gz
+      windows-amd64: sha256:f555e596ebf33f7eff95e3795d74cc397962eefb8ee18cd495978dff2bec2cd5
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/sha256sums.txt
+    '0.17.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/mysqld_exporter-0.17.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:a98e4a160b1bee51e5048b84ded1e27e52944197fea6494e28ee10905bfb4ab8
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/mysqld_exporter-0.17.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:1608eabb75bba3952ff22966994cbcc20c1fb608e6e7a863889151c95114e216
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/mysqld_exporter-0.17.0.linux-amd64.tar.gz
+      linux-amd64: sha256:a68c280e65567612bea72ebd520ed9fc169a2958fe57f3bee966fd9385c79973
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/mysqld_exporter-0.17.0.linux-arm64.tar.gz
+      linux-arm64: sha256:ebcb5f64e02531f5e7be1fb30f831f4b515736141081bdb9b9093b63d910787c
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.0/mysqld_exporter-0.17.0.windows-amd64.tar.gz
+      windows-amd64: sha256:2114981adc0f0a5dc249e912d0e1cd2aef0b8580e3597cc82fb2af835c687f9a
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/sha256sums.txt
+    '0.17.1':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/mysqld_exporter-0.17.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:1513ee1badfca57cf8e7c807974c549b9d7ff59b15e0a076278d0f33db4aa8e3
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/mysqld_exporter-0.17.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c55b9551c6588e1111248f7fa5dea7729e76af6fe3ec9575006a5f9986452e56
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/mysqld_exporter-0.17.1.linux-amd64.tar.gz
+      linux-amd64: sha256:5f5c9a612577e5f0d9e5943592f970ce8432e0f92aba65a9d086ed39c74b00db
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/mysqld_exporter-0.17.1.linux-arm64.tar.gz
+      linux-arm64: sha256:7a98c5e376d5973c1279bd3a629c46744a6cc7c5faec56ee474040aa38088cc5
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.1/mysqld_exporter-0.17.1.windows-amd64.tar.gz
+      windows-amd64: sha256:ff9ac6f1a3155b9a39c0599d7b6024cf2b127955d9bfad0a219f2f30d6ad8cab
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/sha256sums.txt
+    '0.17.2':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/mysqld_exporter-0.17.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:c16d12cfff38d6289a374fd9ba7b1bf661de096e79edccfb92ada7f947e586e6
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/mysqld_exporter-0.17.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a55c70f7e2e7c17f9fa388e78174d22739ca5f13f5afd10b674934b11ad451f4
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/mysqld_exporter-0.17.2.linux-amd64.tar.gz
+      linux-amd64: sha256:ef6a2322b869d7d3c1ee3493e28a939ff80b367373142b9b2f3f70a6709d00d7
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/mysqld_exporter-0.17.2.linux-arm64.tar.gz
+      linux-arm64: sha256:7d7ba18830ca374812a75cca1519b7c2fdea6d14183787bcd1b36900cdf588ee
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.17.2/mysqld_exporter-0.17.2.windows-amd64.tar.gz
+      windows-amd64: sha256:35aa8b9824ffe62b99b7fc567f0564d224cf8833723fbe474e063f6de3970e46
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/sha256sums.txt
+    '0.18.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/mysqld_exporter-0.18.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:f136a4159d9cf779ead6d612a76b64922729506256bad1d8360e02a98497f83c
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/mysqld_exporter-0.18.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b2faa4abd98823ee42a7667fad362dfb00acec57e3ab2d4572ba7e5cf828284b
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/mysqld_exporter-0.18.0.linux-amd64.tar.gz
+      linux-amd64: sha256:46e8f45654352bdd42d162b2b4a68f00055d45acc168f9c068235b9e3acc39c1
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/mysqld_exporter-0.18.0.linux-arm64.tar.gz
+      linux-arm64: sha256:abdb452600ca086b68244aadf8045fbf0b6a48dcb76eed5576995806c176f6ce
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.18.0/mysqld_exporter-0.18.0.windows-amd64.tar.gz
+      windows-amd64: sha256:136a8157853c6d4ea72e4f3147995c4981f3754a0cd323fc8aba25b32e92f3bc
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/sha256sums.txt
+    '0.19.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/mysqld_exporter-0.19.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:423bc6774589e172fd16bb0a0424652a57245adeddf47a72fe3cd847b5a02617
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/mysqld_exporter-0.19.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:67932adc812b0dd811b01c6fe450b36b29f2c5e91497b6aa577008a9ff1c857a
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/mysqld_exporter-0.19.0.linux-amd64.tar.gz
+      linux-amd64: sha256:97238be558bd1a6aa6b9a927fa21d91dc5cabe6b9e00678b5cafa2bbb3899e72
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/mysqld_exporter-0.19.0.linux-arm64.tar.gz
+      linux-arm64: sha256:c0ced018825d9e8c69619df4995132f7256c1bc9e947acd31978351723b72557
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.19.0/mysqld_exporter-0.19.0.windows-amd64.tar.gz
+      windows-amd64: sha256:8bdc7e0f17365414bcc6dfb270701e548e630d2159017b6f5d2c332f3fd89d93
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/sha256sums.txt
+    '0.20.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/mysqld_exporter-0.20.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:ed5bb6a130156586c995840dacc4faad1cdfc1624741ea28a873e56ba17232ae
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/mysqld_exporter-0.20.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c0f834a7d015138fdb0fad3fa6a1076fcf0361ae8b90c58f2257cab76f33382b
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/mysqld_exporter-0.20.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5773496e9962ca3817b3599fe4d74f218c95c1295eb2a742462df8e035fe51bd
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/mysqld_exporter-0.20.0.linux-arm64.tar.gz
+      linux-arm64: sha256:837804c0a59cbe1f3ab46670dec1b4c37940c8d48062374691b27f1f37abf8dd
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.20.0/mysqld_exporter-0.20.0.windows-amd64.tar.gz
+      windows-amd64: sha256:66fac4a545a420f79f45ce0144ccf7585776838b5713e44350f3420cc4229e5d
+    # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/sha256sums.txt
+    '0.21.0':
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/mysqld_exporter-0.21.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:fbba838286d0c55f961b5873c753dc2a58e116d52ce654360b3a98495054b151
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/mysqld_exporter-0.21.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:fcf0a72f78e34e2169fefc4402eb2b651b4ff946e24ed42587925e34b7ebd44e
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/mysqld_exporter-0.21.0.linux-amd64.tar.gz
+      linux-amd64: sha256:dc38d4173ab07d1e2ec8699a3957d29d31c0b9619822cc3a451771c468f704c7
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/mysqld_exporter-0.21.0.linux-arm64.tar.gz
+      linux-arm64: sha256:15e9dc9749a4cec2ddcb8195f1c4ff04ba4edc9ad6269efc4ee174aa1c7d5c07
+      # https://github.com/prometheus/mysqld_exporter/releases/download/v0.21.0/mysqld_exporter-0.21.0.windows-amd64.tar.gz
+      windows-amd64: sha256:55c43fb114192c0f328110db4a5ee23e42be61d427cc839dd3195b813036476d
   node_exporter:
     '0.18.1':
       darwin-amd64: sha256:20fadb3108de0a9cc70a1333394e5be90416b4f91025f9fc66f5736335e94398
@@ -866,6 +1766,146 @@ prometheus_installer_checksums:
       darwin-amd64: sha256:28ba8d59aaca84455a6caa03e009adf4067fb0b9bbda6003aa17def38ea02370
       # https://github.com/prometheus/node_exporter/releases/download/v1.7.0/node_exporter-1.7.0.linux-amd64.tar.gz
       linux-amd64: sha256:a550cd5c05f760b7934a2d0afad66d2e92e681482f5f57a917465b1fba3b02a6
+    # https://github.com/prometheus/node_exporter/releases/download/v1.8.0/sha256sums.txt
+    '1.8.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.0/node_exporter-1.8.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:19ca134a1b00dd80ac28c6829d97cbaa1d6ba60356ec19d6dc7976ebad489022
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.0/node_exporter-1.8.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9f2b1758158788ce5853457a977c3ada659b608943e3f277ecd9d4a522475a4e
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.0/node_exporter-1.8.0.linux-amd64.tar.gz
+      linux-amd64: sha256:c184e5dd98d518ac468339a9e073c233f777e0948a18862dd88e3f1bdcdf1438
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.0/node_exporter-1.8.0.linux-arm64.tar.gz
+      linux-arm64: sha256:a6d1924f6ec46cdacbeeb24b23af6b41fff0f1dd14f5cb19d7c1379c9c822146
+    # https://github.com/prometheus/node_exporter/releases/download/v1.8.1/sha256sums.txt
+    '1.8.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.1/node_exporter-1.8.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:21732bc4baf4833f18af3a5dfd24a1349a16504efb89a5269442e914236307a0
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.1/node_exporter-1.8.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:48d04a4def75b7096a36169c4c578b70c197a5f0dd36a6caebef585e5e459ff9
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.1/node_exporter-1.8.1.linux-amd64.tar.gz
+      linux-amd64: sha256:fbadb376afa7c883f87f70795700a8a200f7fd45412532cc1938a24d41078011
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.1/node_exporter-1.8.1.linux-arm64.tar.gz
+      linux-arm64: sha256:3b5c4765e429d73d0ec83fcd14af39087025e1f7073422fa24be8f4fa3d3bb96
+    # https://github.com/prometheus/node_exporter/releases/download/v1.8.2/sha256sums.txt
+    '1.8.2':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.2/node_exporter-1.8.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:97ad998fe48904a8b085f2c5adc6a6eed85389f5fc298a6d2e94ee2e73cf1728
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.2/node_exporter-1.8.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:1b50711d389116d0b6d414240e06fbedfc6bbec6a710fef16771c113a1f7e83c
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.2/node_exporter-1.8.2.linux-amd64.tar.gz
+      linux-amd64: sha256:6809dd0b3ec45fd6e992c19071d6b5253aed3ead7bf0686885a51d85c6643c66
+      # https://github.com/prometheus/node_exporter/releases/download/v1.8.2/node_exporter-1.8.2.linux-arm64.tar.gz
+      linux-arm64: sha256:627382b9723c642411c33f48861134ebe893e70a63bcc8b3fc0619cd0bfac4be
+    # https://github.com/prometheus/node_exporter/releases/download/v1.9.0/sha256sums.txt
+    '1.9.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.0/node_exporter-1.9.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:5667dd4ded2d6caa16a5d465423d2c3c8ee753f846be53cc85b09abf32afef5e
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.0/node_exporter-1.9.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f4ca645fe7d9b3c54d5c733679c6380d1e8d12de08621519ff31fe0cb52d366e
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.0/node_exporter-1.9.0.linux-amd64.tar.gz
+      linux-amd64: sha256:e7b65ea30eec77180487d518081d3dcb121b975f6d95f1866dfb9156c5b24075
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.0/node_exporter-1.9.0.linux-arm64.tar.gz
+      linux-arm64: sha256:5314fae1efff19abf807cfc8bd7dadbd47a35565c1043c236ffb0689dc15ef4f
+    # https://github.com/prometheus/node_exporter/releases/download/v1.9.1/sha256sums.txt
+    '1.9.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.1/node_exporter-1.9.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:1484572dc2845de3278953e3a83fab0db570fcbf3a39357b8e42bfe06aef62a9
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.1/node_exporter-1.9.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:3cfdcbc73436fdb631a8837ea9b57c846e0aeba66704ce84d6dafb23e84825eb
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.1/node_exporter-1.9.1.linux-amd64.tar.gz
+      linux-amd64: sha256:becb950ee80daa8ae7331d77966d94a611af79ad0d3307380907e0ec08f5b4e8
+      # https://github.com/prometheus/node_exporter/releases/download/v1.9.1/node_exporter-1.9.1.linux-arm64.tar.gz
+      linux-arm64: sha256:848f139986f63232ced83babe3cad1679efdbb26c694737edc1f4fbd27b96203
+    # https://github.com/prometheus/node_exporter/releases/download/v1.10.0/sha256sums.txt
+    '1.10.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.0/node_exporter-1.10.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:a17002789490c5ab22c160a26ed786e5ceaa1de9b9ad9343c74ffafd700edccf
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.0/node_exporter-1.10.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:4e5e3d2cb27248e444fc64c448f34b65430b6d813ad70f0c9a8f193717c90b98
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.0/node_exporter-1.10.0.linux-amd64.tar.gz
+      linux-amd64: sha256:6c2a4d886fc82743f7f97b8e0a0cd80ab0199939edce3cf0b9b36dad8d48d9b4
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.0/node_exporter-1.10.0.linux-arm64.tar.gz
+      linux-arm64: sha256:ecd320c7578745007108e98ce170ea0d12e30480eabbce199a041cd62450a961
+    # https://github.com/prometheus/node_exporter/releases/download/v1.10.1/sha256sums.txt
+    '1.10.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.1/node_exporter-1.10.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:fdcfe95994628995b376200426b931082e144e072457ebf9ec47d748012eefed
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.1/node_exporter-1.10.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e5ce878794829cba3ca824d5453f7856ad00cedfd2b8713b25fb51d786f80bfc
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.1/node_exporter-1.10.1.linux-amd64.tar.gz
+      linux-amd64: sha256:0662f0bc0d57470fe2188738c1bec1ec99716e899d0c557480fb94b9b1d9825f
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.1/node_exporter-1.10.1.linux-arm64.tar.gz
+      linux-arm64: sha256:d60d3a29e30fbbe618516ae41ed359c12523a31dd0a9dc04422ff2fc5e401449
+    # https://github.com/prometheus/node_exporter/releases/download/v1.10.2/sha256sums.txt
+    '1.10.2':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.2/node_exporter-1.10.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:62ff8e7e00ec1b914f11a05d91717d5b16d8e96ca16b00d4573452e30c7fcd66
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.2/node_exporter-1.10.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9268528253c1bb920eba1ae0e90d71c887dd6964fdf15a658c9f318427268162
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.2/node_exporter-1.10.2.linux-amd64.tar.gz
+      linux-amd64: sha256:c46e5b6f53948477ff3a19d97c58307394a29fe64a01905646f026ddc32cb65b
+      # https://github.com/prometheus/node_exporter/releases/download/v1.10.2/node_exporter-1.10.2.linux-arm64.tar.gz
+      linux-arm64: sha256:de69ec8341c8068b7c8e4cfe3eb85065d24d984a3b33007f575d307d13eb89a6
+    # https://github.com/prometheus/node_exporter/releases/download/v1.11.0/sha256sums.txt
+    '1.11.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.0/node_exporter-1.11.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:82193b62d96c778a30767f95073649243d9775422a7d4204e6b0ce3e18fedecb
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.0/node_exporter-1.11.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e1454f16bc75064cf436e2404212796c04c6a37db9f9e43d9f2df320a1e52235
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.0/node_exporter-1.11.0.linux-amd64.tar.gz
+      linux-amd64: sha256:4f8fbd23b8380b8fb720b125fb9029de261dc5fcd68bfe81ae010c0d32f5f6c3
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.0/node_exporter-1.11.0.linux-arm64.tar.gz
+      linux-arm64: sha256:cd09ceffd418e91c25365ad008b2baac88fa1743632b71c620829d3d5596b141
+    # https://github.com/prometheus/node_exporter/releases/download/v1.11.1/sha256sums.txt
+    '1.11.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.1/node_exporter-1.11.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:782318ceb48cb5501271a666d1b015a9406c02cd45dbc9513deca005b91e03a5
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.1/node_exporter-1.11.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:e987428618362c2d2540a68b722bd982ef1486c9961631298f20ea8fd57d3be4
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.1/node_exporter-1.11.1.linux-amd64.tar.gz
+      linux-amd64: sha256:9f5ea48e5bc7b656f8a91a32e7d7deb89f70f73dabd0d974418aca15f37d6810
+      # https://github.com/prometheus/node_exporter/releases/download/v1.11.1/node_exporter-1.11.1.linux-arm64.tar.gz
+      linux-arm64: sha256:ba1886efbd76cb96b0087c695ea8d1b9cb6e8aa946c996d744e9ee16c8e3591a
+    # https://github.com/prometheus/node_exporter/releases/download/v1.12.0/sha256sums.txt
+    '1.12.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.0/node_exporter-1.12.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:8bdcb17bccb5d56f027fd7cf38db7049992490f3201c48a774c79d89bba357f7
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.0/node_exporter-1.12.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b0dff9196b67ff10417c7059fa71b4d27e2a7414d0974b5a19bd1d6273167db2
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.0/node_exporter-1.12.0.linux-amd64.tar.gz
+      linux-amd64: sha256:b206d98e98a431f2687d4c217abb4b15c46a6b272896113ce9a1585cf1a75d1f
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.0/node_exporter-1.12.0.linux-arm64.tar.gz
+      linux-arm64: sha256:4ea211ce95224acb7f7c932693cb25f91f7fbe202c86bf6dc943c8569b3f6bac
+    # https://github.com/prometheus/node_exporter/releases/download/v1.12.1/sha256sums.txt
+    '1.12.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:3506a6d788b768a3c2cd1f58dc97b9ff3fecc5ac9196623d582982db2aa9d0f6
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:35b246a34af55a8f0c3f11067f17aecf9836cfd4689bde364776b3a4ad3a84d6
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.linux-amd64.tar.gz
+      linux-amd64: sha256:b51d8a76aa2a9156a55d501aca6276fae09e262259a5e4e831d2c2222f084e63
+      # https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.linux-arm64.tar.gz
+      linux-arm64: sha256:ad35b605f9954b9f1ffddf5ba054bdc5a98d790b9eae5291e1eeb83f1ecbd0e7
+    # https://github.com/prometheus/node_exporter/releases/download/v1.13.0/sha256sums.txt
+    '1.13.0':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.0/node_exporter-1.13.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:50ed21241676cf55f19c65ccae4057a548317be4680e270556ccd779f167747e
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.0/node_exporter-1.13.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:48e18eace2f1f5163893ed0a52c3dc5c0c702dc2bd9ba8f42c03a56cd0e86b0a
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.0/node_exporter-1.13.0.linux-amd64.tar.gz
+      linux-amd64: sha256:f6a6c72ee04fd6537efede3900ea45385eeade513c99de60d607d4b1611f8e6e
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.0/node_exporter-1.13.0.linux-arm64.tar.gz
+      linux-arm64: sha256:01f65e7ab3e1f7c04e167fbe097968609eebc9d54cbe523b71d101b830f5d54a
+    # https://github.com/prometheus/node_exporter/releases/download/v1.13.1/sha256sums.txt
+    '1.13.1':
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.1/node_exporter-1.13.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:1357fc8860ac45263678965876dd2827ab5d0a60d7ba41f086cdf102387810f1
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.1/node_exporter-1.13.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:41e8a4bd89901f4da6d31780a126ee7e128c93de09346dcbd7baa4ae168b1f32
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.1/node_exporter-1.13.1.linux-amd64.tar.gz
+      linux-amd64: sha256:5c00c5234f1ee45900b25539a5a0ab82146a098c15c16a4ec3bc855b597a6477
+      # https://github.com/prometheus/node_exporter/releases/download/v1.13.1/node_exporter-1.13.1.linux-arm64.tar.gz
+      linux-arm64: sha256:96d82b3b261803f89815b325601cbbc58f49cd8265617bfde1527211934bdd48
   promlens:
     '0.2.0':
       # https://github.com/prometheus/promlens/releases/download/v0.2.0/promlens-0.2.0.darwin-amd64.tar.gz
@@ -879,6 +1919,18 @@ prometheus_installer_checksums:
       darwin-amd64: sha256:a9dfe174d57e6ecfb456db2a7161de3d49f72ce8cdc312855497c89f442d02cb
       # https://github.com/prometheus/promlens/releases/download/v0.3.0/promlens-0.3.0.linux-amd64.tar.gz
       linux-amd64: sha256:8fdcc621cf559b7e55c0e3cf334b8662ae8f53cf999cdf5d7d303d2841f62ef0
+    # https://github.com/prometheus/promlens/releases/download/v0.4.0/sha256sums.txt
+    '0.4.0':
+      # https://github.com/prometheus/promlens/releases/download/v0.4.0/promlens-0.4.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:13c0a91f01395616be8dfaadbf20b82ccc90f4b324f695b401a839fdbeabe21a
+      # https://github.com/prometheus/promlens/releases/download/v0.4.0/promlens-0.4.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9a4a46d99ef24d2b99259ed729d469b188dd1256a54f75d74fedcec2d996e1d9
+      # https://github.com/prometheus/promlens/releases/download/v0.4.0/promlens-0.4.0.linux-amd64.tar.gz
+      linux-amd64: sha256:1919dad57809ea5eab28522ed5cab1ac0adfeb0acb19c82e2ff4abfedc35b14c
+      # https://github.com/prometheus/promlens/releases/download/v0.4.0/promlens-0.4.0.linux-arm64.tar.gz
+      linux-arm64: sha256:913764fef214dc3e13170dfcbabbf613e314c6d9e0e8287b6b38303bfb418676
+      # https://github.com/prometheus/promlens/releases/download/v0.4.0/promlens-0.4.0.windows-amd64.tar.gz
+      windows-amd64: sha256:427be5bd426e6b34d6f711c37ef94b9b100d4acefb0bc9530870f8508096d499
   pushgateway:
     '0.8.0':
       darwin-amd64: sha256:25399a4c6600c1931f9d9bd5294700c2b53f964188b1c6003f9d12a2e176aac1
@@ -966,6 +2018,102 @@ prometheus_installer_checksums:
       linux-amd64: sha256:6fedc802c07f4d83a70d45b73bae9d3ab026f827ecf99c026fc896335e5211b7
       # https://github.com/prometheus/pushgateway/releases/download/v1.7.0/pushgateway-1.7.0.windows-amd64.tar.gz
       windows-amd64: sha256:853569ed50db0594173a0a2b78082b19702f95e379a7d1b941a5efbc9954f0a5
+    # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/sha256sums.txt
+    '1.8.0':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/pushgateway-1.8.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:22629719d35ec94e2aa3926aa3561336fe23abd8e222e9a93289a8d9bf117b69
+      # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/pushgateway-1.8.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:cd5ab3cd186d9f1eff249ef0cc8148a53e813e0bb7a8341aec970219a3994398
+      # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/pushgateway-1.8.0.linux-amd64.tar.gz
+      linux-amd64: sha256:8755652947732b94c2b19aba546e052c68f6831e1895a941853ee0f395a3ae7f
+      # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/pushgateway-1.8.0.linux-arm64.tar.gz
+      linux-arm64: sha256:1673a6fbe415d864f1ce510108bec29e5bb11e08275f7ba90434b9e626eee54e
+      # https://github.com/prometheus/pushgateway/releases/download/v1.8.0/pushgateway-1.8.0.windows-amd64.tar.gz
+      windows-amd64: sha256:9e9debe391b5228b5c4473ce7e883f4d45a02bd1f70e20af246f2ca5ab1d2c05
+    # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/sha256sums.txt
+    '1.9.0':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/pushgateway-1.9.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:cbbaee63b7e4af1ab7448b15ad6680402e4e3aade41ceb4442da1b5b9831fadd
+      # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/pushgateway-1.9.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:928ac6ae7109f3b470c00588a30e6d5f26b5460f44afde23de4c66955fed4d63
+      # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/pushgateway-1.9.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5d7dd3907dc95377d48b3a2bf441bf8a06f75af10536a34116eafad4920fb824
+      # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/pushgateway-1.9.0.linux-arm64.tar.gz
+      linux-arm64: sha256:2bba810865c578a34f08888194bf4ab1aa04855c193b1d301d4b75ac05308888
+      # https://github.com/prometheus/pushgateway/releases/download/v1.9.0/pushgateway-1.9.0.windows-amd64.tar.gz
+      windows-amd64: sha256:251edd5c42174e3117244988386092686d25afc4c9ff1025bbc198dc88bc55ba
+    # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/sha256sums.txt
+    '1.10.0':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/pushgateway-1.10.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:4d09915e3f0d440856ecc412760aae82787f2a52b09a7be3f57198ef3a002468
+      # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/pushgateway-1.10.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:a1de7c8ba28e5b4665fb53b12f2241929f660e20324efcfc665f94b4720ddf5e
+      # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/pushgateway-1.10.0.linux-amd64.tar.gz
+      linux-amd64: sha256:e2310c978da19362f2c7f91668550fdbbbb7421f7dfc8eb81a927e017f7b8d17
+      # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/pushgateway-1.10.0.linux-arm64.tar.gz
+      linux-arm64: sha256:eca6227623edbd8c7a30c2d7974f1516c51945e32508e0df1b9f301f74b88f68
+      # https://github.com/prometheus/pushgateway/releases/download/v1.10.0/pushgateway-1.10.0.windows-amd64.tar.gz
+      windows-amd64: sha256:5100881a8e388efcb3ee79fcd79bfcd219e10a156a95da4ae3b14a162808d23e
+    # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/sha256sums.txt
+    '1.11.0':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/pushgateway-1.11.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:ab18d1f1ce7f74d8fde8c26d235ff030f04352cfda8cc1fa902c0b5664ac8b33
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/pushgateway-1.11.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f9e2b5595b652cef476e15b6c45e36d1d65196f7f6bb72eebac2572a388d422a
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/pushgateway-1.11.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5888b0c36d1b8e85950b6eb81ad168ff485a139807896a8727f877813690170c
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/pushgateway-1.11.0.linux-arm64.tar.gz
+      linux-arm64: sha256:4d6faa82083513d60d7450e6867cc6f4f78a892e7f698500ea97772677690b55
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.0/pushgateway-1.11.0.windows-amd64.tar.gz
+      windows-amd64: sha256:4f48acafdef390a76d3c550589f442626c795db0395c1b9b4eabb43cfa529489
+    # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/sha256sums.txt
+    '1.11.1':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/pushgateway-1.11.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:74dd4f71449793977e468fc7fc779a29bcfcc3479373bf6dc75043615fdfdc33
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/pushgateway-1.11.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:8ce3f74a580908ef9c9b6f7a58595cac4edd6ab0df567e292cdd51ed6384060f
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/pushgateway-1.11.1.linux-amd64.tar.gz
+      linux-amd64: sha256:6ce6ffab84d0d71195036326640295c02165462abd12b8092b0fa93188f5ee37
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/pushgateway-1.11.1.linux-arm64.tar.gz
+      linux-arm64: sha256:b6dc1c1c46d1137e5eda253f6291247e39330d3065a839857b947e59b4f3e64b
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.1/pushgateway-1.11.1.windows-amd64.tar.gz
+      windows-amd64: sha256:432324f9f9aa99e287623324edf8fe2b9abd526eba284032dd06225e90742bbc
+    # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/sha256sums.txt
+    '1.11.2':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/pushgateway-1.11.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:87b91fc5cb53c8afdae7eb58d9931784c93b9a225522cbdedff38b59e01d5b31
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/pushgateway-1.11.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:0387c770a4b33ae1cc189ac34489b2105d378099ae65f9872df0ea49829c172f
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/pushgateway-1.11.2.linux-amd64.tar.gz
+      linux-amd64: sha256:2ec72315e150dda071fdeef09360780a386a67e5207ebaa53bb18f2f1a3b89cf
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/pushgateway-1.11.2.linux-arm64.tar.gz
+      linux-arm64: sha256:b3fb835dbb0a29b1d6f9cd7ae3568a5615e59b96f8787965248cea67163d4db1
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.2/pushgateway-1.11.2.windows-amd64.tar.gz
+      windows-amd64: sha256:d4a4b715435a00b3be39285861787486a474adef1c6301f7ddb3c86d303edd80
+    # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/sha256sums.txt
+    '1.11.3':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/pushgateway-1.11.3.darwin-amd64.tar.gz
+      darwin-amd64: sha256:3626e11ba4d828bcfc305b7e06d0d5f507f3837190d552f837480be0073219de
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/pushgateway-1.11.3.darwin-arm64.tar.gz
+      darwin-arm64: sha256:7a6f3e643a1b744b57fd3233df062d56c771bb1c623bae9e322c5127dddf8c04
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/pushgateway-1.11.3.linux-amd64.tar.gz
+      linux-amd64: sha256:bb0a44dee0953df9e8cd3c082981ff50327de56d965d83bdd9b0957d83921e38
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/pushgateway-1.11.3.linux-arm64.tar.gz
+      linux-arm64: sha256:727ff0098943657b44c21a029be9d9fcc4f249ec72dcb9f0a34aa66b2d5f1ecc
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.3/pushgateway-1.11.3.windows-amd64.tar.gz
+      windows-amd64: sha256:ba22eae5fe5434446cac98ee620accfdb392852583908919e5faa5860da9dc10
+    # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/sha256sums.txt
+    '1.11.4':
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/pushgateway-1.11.4.darwin-amd64.tar.gz
+      darwin-amd64: sha256:fb8367fdf97df4a53df6e1508e07e4f8f747184f1c1b6325d2884b8c64d6e979
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/pushgateway-1.11.4.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ea2f59f76ba498268efb0b8d6fb0aa0bf428ee74e24301531b30e9eed5222041
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/pushgateway-1.11.4.linux-amd64.tar.gz
+      linux-amd64: sha256:e6d631d1f511ce386de2dcbc3bd18a7165d8117588f2aefea15e89cf794751b3
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/pushgateway-1.11.4.linux-arm64.tar.gz
+      linux-arm64: sha256:022adcb52b919a800a5deeefb19533d6f3a76decd86af424197ccd5f1448e81d
+      # https://github.com/prometheus/pushgateway/releases/download/v1.11.4/pushgateway-1.11.4.windows-amd64.tar.gz
+      windows-amd64: sha256:65760946d07b8df3e256f3e2b6e15295a90ad8dad95f2966d118a1ac7046d33e
   statsd_exporter:
     '0.10.5':
       darwin-amd64: sha256:b01ae33abacff6df17de1f3f110b1aa400e4ac148e437b62b639fd4c640e25bd
@@ -1109,6 +2257,90 @@ prometheus_installer_checksums:
       linux-amd64: sha256:00452686595bffca4a4b2d0767d086bb24f0d49b79857c056bab472911bbbb83
       # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.0/statsd_exporter-0.26.0.windows-amd64.tar.gz
       windows-amd64: sha256:2666ce8a065ee537f80777094bd263ef413ec5ae88f0ee58d5f0a0281b7f3df3
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/sha256sums.txt
+    '0.26.1':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/statsd_exporter-0.26.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:26af33bfe689c0e261b221a34d8904f2d5ba74ea13b3ae3d8ff9ec4931b13b1d
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/statsd_exporter-0.26.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b2d0701e13b6b0d251e04a53527883afd960ffed8f6c2f8bc61dbf73c4d20b6a
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/statsd_exporter-0.26.1.linux-amd64.tar.gz
+      linux-amd64: sha256:36b33a04531cf871cf8c9c5d667e3c0ca59c07b4ba496bd6cd066bec4f25cc0d
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/statsd_exporter-0.26.1.linux-arm64.tar.gz
+      linux-arm64: sha256:6f8a04e84eb19beb9ac8623d93820ff60ef4c60ad8eeb3dbc7fd5602300b9d63
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.26.1/statsd_exporter-0.26.1.windows-amd64.tar.gz
+      windows-amd64: sha256:8a211b0993db9173bd2ae80ad78fa8520d22d53f39f695b0374769e36959c37c
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/sha256sums.txt
+    '0.27.1':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/statsd_exporter-0.27.1.darwin-amd64.tar.gz
+      darwin-amd64: sha256:8dd00385e62c7c2d36b922c07055fc28da74494dbead432371e247a9236c5263
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/statsd_exporter-0.27.1.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b461ebaa934f0fd928d55897a6fe409f9083cc3542f28cc7b23e8d5bb4354fbc
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/statsd_exporter-0.27.1.linux-amd64.tar.gz
+      linux-amd64: sha256:f92e552c8780a044dcf0b7980897ee21dbdcc5c60869b6bc1c686e7b3a44909a
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/statsd_exporter-0.27.1.linux-arm64.tar.gz
+      linux-arm64: sha256:04bb93e890ff6eeb50556b721db8ee5fd10d25daa997997e9e2ef10f774611ec
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.1/statsd_exporter-0.27.1.windows-amd64.tar.gz
+      windows-amd64: sha256:8492daafa79d50f011afa681b7d64b0336c22af418cf18eac224a4fb56eba066
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/sha256sums.txt
+    '0.27.2':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/statsd_exporter-0.27.2.darwin-amd64.tar.gz
+      darwin-amd64: sha256:258ac9c2796c5ec1865a95a3a87f65dce30a5a7c454642011e556a455efa3fd5
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/statsd_exporter-0.27.2.darwin-arm64.tar.gz
+      darwin-arm64: sha256:2aa53adc2424b97aa44b65cd57ad79c20a30ed32df4d5e4a596748ee9ff2a7bd
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/statsd_exporter-0.27.2.linux-amd64.tar.gz
+      linux-amd64: sha256:27d41898ac2320c80393b3284da39f2831a1b01a81a69348b438d5981507dca2
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/statsd_exporter-0.27.2.linux-arm64.tar.gz
+      linux-arm64: sha256:7744e12acd4ab3480077b8237e95722bbb1b1c5c6d8cc477202c8c4fffc814d5
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.27.2/statsd_exporter-0.27.2.windows-amd64.tar.gz
+      windows-amd64: sha256:72f880d6565f0367728d0eff69a735366c8e82d5e31976169f20d95c375be17a
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/sha256sums.txt
+    '0.28.0':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/statsd_exporter-0.28.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:341f51d01d3cbadf58c233046c9b4ea8fbb455137c6c19742b96b5c1922b400a
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/statsd_exporter-0.28.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:c97d3675707aa7d576a44e12941fd771846e9f55842505c10b59a7b34828c659
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/statsd_exporter-0.28.0.linux-amd64.tar.gz
+      linux-amd64: sha256:6951081e3115669e4353975f897dda1cefddef5a5d16addc908485d9be16b72b
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/statsd_exporter-0.28.0.linux-arm64.tar.gz
+      linux-arm64: sha256:7d361ebbd77b8cd51d03ad2e1c6fab727b9ae1b8322a5a855c1072dfd4491088
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.28.0/statsd_exporter-0.28.0.windows-amd64.tar.gz
+      windows-amd64: sha256:5a60d6fa14c29edaa844897932674fd446d42f10b0125ebb5ee146729ee8bb36
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/sha256sums.txt
+    '0.29.0':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/statsd_exporter-0.29.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:71d8ac007c9145261fdc2cd35d055fb08e53235ef30c481c3e64f043d1554d94
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/statsd_exporter-0.29.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:b429a8f570f7b171fa5251240460c3b43e39b08da95ca2dfed767e08059dee77
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/statsd_exporter-0.29.0.linux-amd64.tar.gz
+      linux-amd64: sha256:46e39d834247fcd6219b9076a1c1065973859b70f7316b5159f158ce2da9c2b6
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/statsd_exporter-0.29.0.linux-arm64.tar.gz
+      linux-arm64: sha256:ed66d0fc603e59b9381d9e489a9ec51e759da31be7554a28ac71d289980c13d9
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.29.0/statsd_exporter-0.29.0.windows-amd64.tar.gz
+      windows-amd64: sha256:5e3dfd92f763d265a18bfcd08797c99a2643b3172b791605a95ddb3e9e407fd6
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/sha256sums.txt
+    '0.30.0':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/statsd_exporter-0.30.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:093924b085edd29eba4514923cbea6133ef0acffb579a6b919b74ea3f0d38c07
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/statsd_exporter-0.30.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:533bda50bc507177c76473c6f40d07b83c8f87aa05deec6cee8b24397c449734
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/statsd_exporter-0.30.0.linux-amd64.tar.gz
+      linux-amd64: sha256:df0c1b640384e0495b5127f3d92a012aea39add175320219b5818380421a863b
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/statsd_exporter-0.30.0.linux-arm64.tar.gz
+      linux-arm64: sha256:386f6808df1c0a8de1ddf79a1c25e13517f37a1c508b4a8bd53f3b5d02aed0df
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.30.0/statsd_exporter-0.30.0.windows-amd64.tar.gz
+      windows-amd64: sha256:b37cbe1d49ce9d33ec2e75c3039d04b709bcbec0ada71527ca3abdd24a1bab74
+    # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/sha256sums.txt
+    '0.31.0':
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/statsd_exporter-0.31.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:2ce59d3bec8d854928caaa5f31f4aeb03de559d635bc132c46cc0b5d6be4f41e
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/statsd_exporter-0.31.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:ed6e6ea35b7c9eb83bd745071dad53d13fbf4cd70131145694040e29cb438975
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/statsd_exporter-0.31.0.linux-amd64.tar.gz
+      linux-amd64: sha256:5ecc9ef3f2ff3b0dc6e4b7f67a147b414ab2c296c5ec60f91424979b45e9a614
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/statsd_exporter-0.31.0.linux-arm64.tar.gz
+      linux-arm64: sha256:2a0b0028a6da4d051b612a8f8ac5ebe0eca89854dc6f77e0238cbb3c5d3b1301
+      # https://github.com/prometheus/statsd_exporter/releases/download/v0.31.0/statsd_exporter-0.31.0.windows-amd64.tar.gz
+      windows-amd64: sha256:2a6d4bbee96336bb9ef15a538ba31a0b522bf07a2a5c10a7b90feac484e9bd5f
   bind_exporter:
     '0.3.0':
       # https://github.com/prometheus-community/bind_exporter/releases/download/v0.3.0/bind_exporter-0.3.0.darwin-amd64.tar.gz
@@ -1152,3 +2384,15 @@ prometheus_installer_checksums:
       linux-amd64: sha256:2c46478ef36d2359255cb32347218843f75c8831d31102deaaeaeb9ed74a9ad2
       # https://github.com/prometheus-community/bind_exporter/releases/download/v0.7.0/bind_exporter-0.7.0.windows-amd64.tar.gz
       windows-amd64: sha256:cba5ebf7e0ddc8272bfd1ee69023fdd5217b38dd23120c03de3272d7a93d30de
+    # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/sha256sums.txt
+    '0.8.0':
+      # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/bind_exporter-0.8.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:2751db5cfd370e4cc8bf22e020d39c3eede1a10a74e27e17ae2634b23315c858
+      # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/bind_exporter-0.8.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:f31e2aa2600ae7ac45c3f19745bebbcfa1eced93fd83177af8398d9bdf321374
+      # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/bind_exporter-0.8.0.linux-amd64.tar.gz
+      linux-amd64: sha256:837c9ef62a8b960f9ebdd241991d46f7c7a26f2db510254993986e50d75d37a4
+      # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/bind_exporter-0.8.0.linux-arm64.tar.gz
+      linux-arm64: sha256:ba2515d87dd90b6e32f13a9f84d8cab2311b3e8315ad68b1780d746533f54b00
+      # https://github.com/prometheus-community/bind_exporter/releases/download/v0.8.0/bind_exporter-0.8.0.windows-amd64.tar.gz
+      windows-amd64: sha256:b962f6011cf77726d5bbaa392146c22099cbe43089f9ea9ff7b4b0362f27f41e

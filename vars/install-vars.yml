@@ -1,5 +1,5 @@
 ---
-# vars file for prometheus-installer
+# vars file for prometheus_installer
 prometheus_installer_name: '{{ prometheus_installer_app.name }}-{{ prometheus_installer_app.version }}.{{ prometheus_installer_platform }}'
 
 prometheus_installer_tgz: '{{ prometheus_installer_name }}.tar.gz'
