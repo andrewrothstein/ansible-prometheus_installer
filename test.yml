@@ -3,3 +3,24 @@
   hosts: all
   roles:
     - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Executing each installed program with --version
+      ansible.builtin.command: '{{ prometheus_installer_parent_dir }}/bin/{{ item.name }} --version'
+      changed_when: false
+      register: prometheus_installer_test_version
+      loop: '{{ prometheus_installer_versions }}'
+      loop_control:
+        label: '{{ item.name }} {{ item.version }}'
+    - name: Output from each --version
+      ansible.builtin.debug:
+        msg: '{{ item.stdout_lines | default([]) + item.stderr_lines | default([]) }}'
+      loop: '{{ prometheus_installer_test_version.results }}'
+      loop_control:
+        label: '{{ item.item.name }}'
+    - name: Asserting each program reports the requested version
+      ansible.builtin.assert:
+        that:
+          - item.item.version in (item.stdout ~ item.stderr)
+      loop: '{{ prometheus_installer_test_version.results }}'
+      loop_control:
+        label: '{{ item.item.name }} {{ item.item.version }}'
