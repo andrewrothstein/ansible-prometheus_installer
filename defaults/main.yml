@@ -10,7 +10,7 @@ prometheus_installer_arch_map:
 
 prometheus_installer_versions:
   - name: prometheus
-    version: 3.16.0
+    version: 3.17.0
   - name: alertmanager
     version: 0.35.1
   - name: blackbox_exporter
@@ -676,6 +676,18 @@ prometheus_installer_checksums:
       linux-arm64: sha256:fd8571b8162f4020232d886f17340bcf92e1722985ae3b4c1d096157826c0fbe
       # https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.tar.gz
       windows-amd64: sha256:9e46350ae75dfa766e64d4abbc00f45a327bb4198915b3fe4d74baa809a83223
+    # https://github.com/prometheus/prometheus/releases/download/v3.17.0/sha256sums.txt
+    '3.17.0':
+      # https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-amd64.tar.gz
+      darwin-amd64: sha256:4828ff9547ed628178fb21aa53f7325669cb131eeca77fda502e38b806578948
+      # https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-arm64.tar.gz
+      darwin-arm64: sha256:9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df
+      # https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.linux-amd64.tar.gz
+      linux-amd64: sha256:9a73a05033c76ccec9dba2285eabdd897d347186908fa79417356f915fdb9427
+      # https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.linux-arm64.tar.gz
+      linux-arm64: sha256:149efa3659ecb9b656f49ed1c3f6527e5d069730a0f7f54e072afa8f2377ae04
+      # https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.windows-amd64.tar.gz
+      windows-amd64: sha256:08fe5229eb2feb58c0ae898c96b6fa74288924ae3f92db139fecbe3bd47c7e19
   alertmanager:
     '0.17.0':
       darwin-amd64: sha256:efeebaa8e51c521ecb3440345fb65962533cae022d71dff8b127911e893ded2a
