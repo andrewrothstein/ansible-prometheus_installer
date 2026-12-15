@@ -28,7 +28,7 @@ Example Playbook
     - role: andrewrothstein.prometheus_installer
       prometheus_installer_versions:
         - name: prometheus
-          version: 3.16.0
+          version: 3.17.0
         - name: node_exporter
           version: 1.13.1
 ```

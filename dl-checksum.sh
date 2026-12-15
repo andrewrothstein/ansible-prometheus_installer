@@ -19,7 +19,7 @@ PLATFORMS='darwin-amd64 darwin-arm64 linux-amd64 linux-arm64 windows-amd64'
 # https://github.com/prometheus-community/bind_exporter/releases
 default_ver() {
     case "$1" in
-        prometheus) echo 3.16.0 ;;
+        prometheus) echo 3.17.0 ;;
         alertmanager) echo 0.35.1 ;;
         blackbox_exporter) echo 0.30.0 ;;
         consul_exporter) echo 0.13.0 ;;
